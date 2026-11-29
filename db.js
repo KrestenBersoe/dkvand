@@ -98,13 +98,37 @@ function poolStats() {
   return { total: pool.totalCount, idle: pool.idleCount, waiting: pool.waitingCount };
 }
 
+// OPSTARTS-RETRY (2026-11-29, produktionshændelse — sitet nede, maskinen i
+// crash-løkke): under opstart laver serveren tungt synkront arbejde (store
+// JSON-filer, grid-opbygning) og kan blokere hændelsesløkken i mere end
+// connectionTimeoutMillis, så pg melder "Connection terminated due to
+// connection timeout" på en ellers rask database. Fejlen opstår FØR
+// forespørgslen er sendt (puljen kunne ikke levere en forbindelse), så et nyt
+// forsøg er sikkert — ingen risiko for dobbelt-udførelse. Kun de første
+// STARTUP_RETRY_WINDOW_MS efter processtart: senere skal en hængende
+// forbindelse fejle hurtigt (se connectionTimeoutMillis ovenfor), ikke
+// forlænge en brugers request.
+const STARTUP_RETRY_WINDOW_MS = 90 * 1000;
+const STARTUP_RETRY_DELAYS_MS = [500, 1500, 4000, 8000, 15000];
+const PROCESS_STARTED_AT = Date.now();
+function isConnectAcquireError(e) {
+  const m = String((e && e.message) || '');
+  return /connection timeout/i.test(m) || ['ECONNREFUSED', 'ETIMEDOUT', 'ENOTFOUND', 'EAI_AGAIN'].includes(e && e.code);
+}
+
 /** @param {string} text @param {any[]} [params] */
 async function query(text, params) {
-  try {
-    return await pool.query(text, params);
-  } catch (e) {
-    console.warn('Postgres-forespørgsel fejlede —', e.message, poolStats());
-    throw e;
+  for (let attempt = 0; ; attempt++) {
+    try {
+      return await pool.query(text, params);
+    } catch (e) {
+      const canRetry = isConnectAcquireError(e)
+        && attempt < STARTUP_RETRY_DELAYS_MS.length
+        && Date.now() - PROCESS_STARTED_AT < STARTUP_RETRY_WINDOW_MS;
+      console.warn('Postgres-forespørgsel fejlede —', e.message, poolStats(), canRetry ? `(forsøger igen om ${STARTUP_RETRY_DELAYS_MS[attempt]} ms)` : '');
+      if (!canRetry) throw e;
+      await new Promise(r => setTimeout(r, STARTUP_RETRY_DELAYS_MS[attempt]));
+    }
   }
 }
 
