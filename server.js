@@ -6202,8 +6202,7 @@ async function runWatershedSync() {
 // ovenfor (rute-registrering, setInterval-opsætning, den forsinkede
 // warmCache()-opstart) kræver ikke databasen og kører uændret synkront —
 // kun selve lytte-starten er gated.
-Promise.all([appMetrics.ready, badestedObs.ready, tenantAdmin.ready, adminUsers.ready, badestedOverrides.ready, overloebEvents.ready, pageViews.ready, privateSites.ready, schema])
-  .then(() => {
+function startServer() {
     app.listen(PORT, HOST, () => {
       console.log(`Overløbsrisiko server kører på http://${HOST}:${PORT}`);
       console.log(`  Vejr-proxy: /api/weather?lat=55.7&lng=12.5`);
@@ -6240,8 +6239,21 @@ Promise.all([appMetrics.ready, badestedObs.ready, tenantAdmin.ready, adminUsers.
       getCurrentGrid: () => currentsCache.grid,
       privateSites,
     });
+}
+
+// RETTET (2026-11-29, produktionshændelse): tidligere process.exit(1) ved
+// ÉN mislykket skema-oprettelse — en kortvarig Postgres-/opstartsforsinkelse
+// gjorde derved HELE sitet utilgængeligt (crash-løkke til Flys grænse på 10
+// genstarter). Nu startes serveren alligevel (degraderet): tabellerne findes
+// allerede i produktion (CREATE TABLE IF NOT EXISTS), og Postgres-afhængige
+// endpoints fejler som ved enhver senere databasefejl. Skemaændringer fra
+// en ny deploy anvendes først ved næste vellykkede opstart.
+Promise.all([appMetrics.ready, badestedObs.ready, tenantAdmin.ready, adminUsers.ready, badestedOverrides.ready, overloebEvents.ready, pageViews.ready, privateSites.ready, schema])
+  .then(startServer, e => {
+    console.error('Kunne ikke klargøre Postgres-skema ved opstart — starter serveren DEGRADERET (database-endpoints kan fejle):', e.message);
+    startServer();
   })
   .catch(e => {
-    console.error('Kunne ikke klargøre Postgres-skema ved opstart — serveren starter IKKE:', e.message);
+    console.error('Serveren kunne ikke starte:', e);
     process.exit(1);
   });
