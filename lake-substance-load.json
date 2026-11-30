@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-08-10T10:18:40.108Z",
-  "lakeCount": 637,
+  "generatedAt": "2026-11-30T06:34:29.184Z",
+  "lakeCount": 642,
   "caveat": "Rå sum af matchede udløb, IKKE flow-routet/henfaldsvægtet. Se scriptets filhoved for fulde forbehold.",
   "possiblyConnectedGroups": [
     [
@@ -17,10 +17,18 @@
       "Kongens Kær"
     ],
     [
+      "Mulen",
+      "Krageø Sø"
+    ],
+    [
       "Skovrød Sø",
       "Ebberød Dam",
       "Agersø",
       "Store Stubbesø"
+    ],
+    [
+      "Følstrup Dam",
+      "Følstrup Engsø"
     ],
     [
       "Nihøje Sø",
@@ -817,6 +825,41 @@
         "phosphorCoverage": "18/18"
       }
     },
+    "Saltbæk Vig": {
+      "outletsMatched": 9,
+      "viaOwnCatchment": 0,
+      "viaUpstream": 9,
+      "qualityCodeCounts": {
+        "0": 0,
+        "1": 1,
+        "2": 8,
+        "3": 0
+      },
+      "concretYear": {
+        "volumeM3": 70332,
+        "volumeCoverage": "9/9",
+        "codKg": 5324,
+        "codCoverage": "9/9",
+        "bodKg": 794,
+        "bodCoverage": "9/9",
+        "nitrogenKg": 287,
+        "nitrogenCoverage": "9/9",
+        "phosphorKg": 48.2,
+        "phosphorCoverage": "9/9"
+      },
+      "normalYear": {
+        "volumeM3": 80426,
+        "volumeCoverage": "9/9",
+        "codKg": 6034,
+        "codCoverage": "9/9",
+        "bodKg": 891,
+        "bodCoverage": "9/9",
+        "nitrogenKg": 326,
+        "nitrogenCoverage": "9/9",
+        "phosphorKg": 53.8,
+        "phosphorCoverage": "9/9"
+      }
+    },
     "Gødstrup Engsø": {
       "outletsMatched": 19,
       "viaOwnCatchment": 0,
@@ -1028,73 +1071,73 @@
       }
     },
     "Rejkær Sø": {
-      "outletsMatched": 15,
+      "outletsMatched": 14,
       "viaOwnCatchment": 1,
-      "viaUpstream": 14,
+      "viaUpstream": 13,
       "qualityCodeCounts": {
         "0": 0,
         "1": 0,
-        "2": 15,
+        "2": 14,
         "3": 0
       },
       "concretYear": {
-        "volumeM3": 200503,
-        "volumeCoverage": "15/15",
-        "codKg": 17262,
-        "codCoverage": "15/15",
-        "bodKg": 2715,
-        "bodCoverage": "15/15",
-        "nitrogenKg": 1065,
-        "nitrogenCoverage": "15/15",
-        "phosphorKg": 164.5,
-        "phosphorCoverage": "15/15"
+        "volumeM3": 197174,
+        "volumeCoverage": "14/14",
+        "codKg": 16663,
+        "codCoverage": "14/14",
+        "bodKg": 2615,
+        "bodCoverage": "14/14",
+        "nitrogenKg": 1025,
+        "nitrogenCoverage": "14/14",
+        "phosphorKg": 157.5,
+        "phosphorCoverage": "14/14"
       },
       "normalYear": {
-        "volumeM3": 163205,
-        "volumeCoverage": "15/15",
-        "codKg": 11806,
-        "codCoverage": "15/15",
-        "bodKg": 1736,
-        "bodCoverage": "15/15",
-        "nitrogenKg": 648,
-        "nitrogenCoverage": "15/15",
-        "phosphorKg": 133.02,
-        "phosphorCoverage": "15/15"
+        "volumeM3": 159321,
+        "volumeCoverage": "14/14",
+        "codKg": 11107,
+        "codCoverage": "14/14",
+        "bodKg": 1619,
+        "bodCoverage": "14/14",
+        "nitrogenKg": 601,
+        "nitrogenCoverage": "14/14",
+        "phosphorKg": 125.25,
+        "phosphorCoverage": "14/14"
       }
     },
     "Tåstrup Sø": {
-      "outletsMatched": 149,
+      "outletsMatched": 150,
       "viaOwnCatchment": 7,
-      "viaUpstream": 142,
+      "viaUpstream": 143,
       "qualityCodeCounts": {
         "0": 10,
         "1": 35,
-        "2": 89,
+        "2": 90,
         "3": 15
       },
       "concretYear": {
-        "volumeM3": 2814513,
-        "volumeCoverage": "149/149",
-        "codKg": 105228,
-        "codCoverage": "134/149",
-        "bodKg": 13197,
-        "bodCoverage": "134/149",
-        "nitrogenKg": 4263,
-        "nitrogenCoverage": "134/149",
-        "phosphorKg": 461.08,
-        "phosphorCoverage": "134/149"
+        "volumeM3": 2814816,
+        "volumeCoverage": "150/150",
+        "codKg": 105283,
+        "codCoverage": "135/150",
+        "bodKg": 13206,
+        "bodCoverage": "135/150",
+        "nitrogenKg": 4267,
+        "nitrogenCoverage": "135/150",
+        "phosphorKg": 462.08,
+        "phosphorCoverage": "135/150"
       },
       "normalYear": {
         "volumeM3": 2562353,
-        "volumeCoverage": "134/149",
+        "volumeCoverage": "135/150",
         "codKg": 96242,
-        "codCoverage": "134/149",
+        "codCoverage": "135/150",
         "bodKg": 12184,
-        "bodCoverage": "134/149",
+        "bodCoverage": "135/150",
         "nitrogenKg": 4019,
-        "nitrogenCoverage": "134/149",
+        "nitrogenCoverage": "135/150",
         "phosphorKg": 445.15,
-        "phosphorCoverage": "134/149"
+        "phosphorCoverage": "135/150"
       }
     },
     "Kær Vig": {
@@ -1133,38 +1176,73 @@
       }
     },
     "Grusgravsø 4.3": {
-      "outletsMatched": 65,
-      "viaOwnCatchment": 29,
+      "outletsMatched": 64,
+      "viaOwnCatchment": 28,
       "viaUpstream": 36,
       "qualityCodeCounts": {
-        "0": 10,
+        "0": 9,
         "1": 15,
         "2": 40,
         "3": 0
       },
       "concretYear": {
-        "volumeM3": 964767,
-        "volumeCoverage": "65/65",
-        "codKg": 59535,
-        "codCoverage": "65/65",
-        "bodKg": 7878,
-        "bodCoverage": "65/65",
-        "nitrogenKg": 2798,
-        "nitrogenCoverage": "65/65",
-        "phosphorKg": 439.62,
-        "phosphorCoverage": "65/65"
+        "volumeM3": 964025,
+        "volumeCoverage": "64/64",
+        "codKg": 59401,
+        "codCoverage": "64/64",
+        "bodKg": 7856,
+        "bodCoverage": "64/64",
+        "nitrogenKg": 2789,
+        "nitrogenCoverage": "64/64",
+        "phosphorKg": 438.14,
+        "phosphorCoverage": "64/64"
       },
       "normalYear": {
-        "volumeM3": 993918,
-        "volumeCoverage": "65/65",
-        "codKg": 60813,
-        "codCoverage": "65/65",
-        "bodKg": 8023,
-        "bodCoverage": "65/65",
-        "nitrogenKg": 2839,
-        "nitrogenCoverage": "65/65",
+        "volumeM3": 993152,
+        "volumeCoverage": "64/64",
+        "codKg": 60780,
+        "codCoverage": "64/64",
+        "bodKg": 8017,
+        "bodCoverage": "64/64",
+        "nitrogenKg": 2838,
+        "nitrogenCoverage": "64/64",
         "phosphorKg": 445.63,
-        "phosphorCoverage": "65/65"
+        "phosphorCoverage": "64/64"
+      }
+    },
+    "Mulen": {
+      "outletsMatched": 105,
+      "viaOwnCatchment": 0,
+      "viaUpstream": 105,
+      "qualityCodeCounts": {
+        "0": 52,
+        "1": 8,
+        "2": 45,
+        "3": 0
+      },
+      "concretYear": {
+        "volumeM3": 2193399,
+        "volumeCoverage": "105/105",
+        "codKg": 117414,
+        "codCoverage": "105/105",
+        "bodKg": 15247,
+        "bodCoverage": "105/105",
+        "nitrogenKg": 5255,
+        "nitrogenCoverage": "105/105",
+        "phosphorKg": 782.35,
+        "phosphorCoverage": "105/105"
+      },
+      "normalYear": {
+        "volumeM3": 2220930,
+        "volumeCoverage": "105/105",
+        "codKg": 117867,
+        "codCoverage": "105/105",
+        "bodKg": 15225,
+        "bodCoverage": "105/105",
+        "nitrogenKg": 5240,
+        "nitrogenCoverage": "105/105",
+        "phosphorKg": 777.63,
+        "phosphorCoverage": "105/105"
       }
     },
     "Skovrød Sø": {
@@ -1308,38 +1386,38 @@
       }
     },
     "Strølille Gravsø": {
-      "outletsMatched": 171,
+      "outletsMatched": 173,
       "viaOwnCatchment": 4,
-      "viaUpstream": 167,
+      "viaUpstream": 169,
       "qualityCodeCounts": {
         "0": 84,
         "1": 27,
         "2": 59,
-        "3": 1
+        "3": 3
       },
       "concretYear": {
         "volumeM3": 2401092,
-        "volumeCoverage": "171/171",
+        "volumeCoverage": "173/173",
         "codKg": 114699,
-        "codCoverage": "170/171",
+        "codCoverage": "170/173",
         "bodKg": 16137,
-        "bodCoverage": "170/171",
+        "bodCoverage": "170/173",
         "nitrogenKg": 6307,
-        "nitrogenCoverage": "170/171",
+        "nitrogenCoverage": "170/173",
         "phosphorKg": 1094.09,
-        "phosphorCoverage": "170/171"
+        "phosphorCoverage": "170/173"
       },
       "normalYear": {
         "volumeM3": 3077482,
-        "volumeCoverage": "170/171",
+        "volumeCoverage": "170/173",
         "codKg": 144267,
-        "codCoverage": "170/171",
+        "codCoverage": "170/173",
         "bodKg": 22424,
-        "bodCoverage": "170/171",
+        "bodCoverage": "170/173",
         "nitrogenKg": 8436,
-        "nitrogenCoverage": "170/171",
+        "nitrogenCoverage": "170/173",
         "phosphorKg": 1546.83,
-        "phosphorCoverage": "170/171"
+        "phosphorCoverage": "170/173"
       }
     },
     "Teglgård Sø": {
@@ -1378,38 +1456,38 @@
       }
     },
     "Kastelsgraven": {
-      "outletsMatched": 24,
-      "viaOwnCatchment": 24,
+      "outletsMatched": 23,
+      "viaOwnCatchment": 23,
       "viaUpstream": 0,
       "qualityCodeCounts": {
         "0": 1,
-        "1": 18,
+        "1": 17,
         "2": 5,
         "3": 0
       },
       "concretYear": {
         "volumeM3": 217657,
-        "volumeCoverage": "24/24",
+        "volumeCoverage": "23/23",
         "codKg": 10890,
-        "codCoverage": "24/24",
+        "codCoverage": "23/23",
         "bodKg": 1309,
-        "bodCoverage": "24/24",
+        "bodCoverage": "23/23",
         "nitrogenKg": 436,
-        "nitrogenCoverage": "24/24",
+        "nitrogenCoverage": "23/23",
         "phosphorKg": 65.38,
-        "phosphorCoverage": "24/24"
+        "phosphorCoverage": "23/23"
       },
       "normalYear": {
         "volumeM3": 481259,
-        "volumeCoverage": "24/24",
+        "volumeCoverage": "23/23",
         "codKg": 183824,
-        "codCoverage": "24/24",
+        "codCoverage": "23/23",
         "bodKg": 9837,
-        "bodCoverage": "24/24",
+        "bodCoverage": "23/23",
         "nitrogenKg": 1423,
-        "nitrogenCoverage": "24/24",
+        "nitrogenCoverage": "23/23",
         "phosphorKg": 408.97,
-        "phosphorCoverage": "24/24"
+        "phosphorCoverage": "23/23"
       }
     },
     "Søbylejet Sø 33": {
@@ -1553,38 +1631,38 @@
       }
     },
     "Gåsehullerne": {
-      "outletsMatched": 385,
+      "outletsMatched": 386,
       "viaOwnCatchment": 0,
-      "viaUpstream": 385,
+      "viaUpstream": 386,
       "qualityCodeCounts": {
         "0": 59,
         "1": 35,
         "2": 280,
-        "3": 11
+        "3": 12
       },
       "concretYear": {
         "volumeM3": 5815591,
-        "volumeCoverage": "385/385",
+        "volumeCoverage": "386/386",
         "codKg": 295956,
-        "codCoverage": "374/385",
+        "codCoverage": "374/386",
         "bodKg": 42122,
-        "bodCoverage": "374/385",
+        "bodCoverage": "374/386",
         "nitrogenKg": 14998,
-        "nitrogenCoverage": "374/385",
+        "nitrogenCoverage": "374/386",
         "phosphorKg": 2090.33,
-        "phosphorCoverage": "374/385"
+        "phosphorCoverage": "374/386"
       },
       "normalYear": {
         "volumeM3": 6054325,
-        "volumeCoverage": "374/385",
+        "volumeCoverage": "374/386",
         "codKg": 297287,
-        "codCoverage": "374/385",
+        "codCoverage": "374/386",
         "bodKg": 41853,
-        "bodCoverage": "374/385",
+        "bodCoverage": "374/386",
         "nitrogenKg": 14825,
-        "nitrogenCoverage": "374/385",
+        "nitrogenCoverage": "374/386",
         "phosphorKg": 2042.41,
-        "phosphorCoverage": "374/385"
+        "phosphorCoverage": "374/386"
       }
     },
     "Søbylejet Sø 31": {
@@ -1662,21 +1740,21 @@
       "viaOwnCatchment": 30,
       "viaUpstream": 147,
       "qualityCodeCounts": {
-        "0": 36,
-        "1": 38,
+        "0": 35,
+        "1": 39,
         "2": 103,
         "3": 0
       },
       "concretYear": {
-        "volumeM3": 3884229,
+        "volumeM3": 3878179,
         "volumeCoverage": "177/177",
-        "codKg": 167407,
+        "codKg": 166318,
         "codCoverage": "177/177",
-        "bodKg": 21025,
+        "bodKg": 20844,
         "bodCoverage": "177/177",
-        "nitrogenKg": 6771,
+        "nitrogenKg": 6698,
         "nitrogenCoverage": "177/177",
-        "phosphorKg": 886.05,
+        "phosphorKg": 874.1,
         "phosphorCoverage": "177/177"
       },
       "normalYear": {
@@ -2148,38 +2226,38 @@
       }
     },
     "Brøns Mølledam": {
-      "outletsMatched": 127,
-      "viaOwnCatchment": 0,
-      "viaUpstream": 127,
+      "outletsMatched": 129,
+      "viaOwnCatchment": 1,
+      "viaUpstream": 128,
       "qualityCodeCounts": {
         "0": 19,
         "1": 6,
         "2": 101,
-        "3": 1
+        "3": 3
       },
       "concretYear": {
         "volumeM3": 1673295,
-        "volumeCoverage": "127/127",
+        "volumeCoverage": "129/129",
         "codKg": 79264,
-        "codCoverage": "126/127",
+        "codCoverage": "126/129",
         "bodKg": 10358,
-        "bodCoverage": "126/127",
+        "bodCoverage": "126/129",
         "nitrogenKg": 3619,
-        "nitrogenCoverage": "126/127",
+        "nitrogenCoverage": "126/129",
         "phosphorKg": 503.67,
-        "phosphorCoverage": "126/127"
+        "phosphorCoverage": "126/129"
       },
       "normalYear": {
         "volumeM3": 1829823,
-        "volumeCoverage": "126/127",
+        "volumeCoverage": "126/129",
         "codKg": 88558,
-        "codCoverage": "126/127",
+        "codCoverage": "126/129",
         "bodKg": 11620,
-        "bodCoverage": "126/127",
+        "bodCoverage": "126/129",
         "nitrogenKg": 4069,
-        "nitrogenCoverage": "126/127",
+        "nitrogenCoverage": "126/129",
         "phosphorKg": 572.58,
-        "phosphorCoverage": "126/127"
+        "phosphorCoverage": "126/129"
       }
     },
     "Grusgravssø ved Rødekro 5": {
@@ -2218,38 +2296,38 @@
       }
     },
     "Nørresø ved Tønder": {
-      "outletsMatched": 176,
+      "outletsMatched": 177,
       "viaOwnCatchment": 4,
-      "viaUpstream": 172,
+      "viaUpstream": 173,
       "qualityCodeCounts": {
         "0": 7,
         "1": 7,
         "2": 158,
-        "3": 4
+        "3": 5
       },
       "concretYear": {
         "volumeM3": 3447374,
-        "volumeCoverage": "176/176",
+        "volumeCoverage": "177/177",
         "codKg": 133104,
-        "codCoverage": "172/176",
+        "codCoverage": "172/177",
         "bodKg": 17020,
-        "bodCoverage": "172/176",
+        "bodCoverage": "172/177",
         "nitrogenKg": 5418,
-        "nitrogenCoverage": "172/176",
+        "nitrogenCoverage": "172/177",
         "phosphorKg": 711.85,
-        "phosphorCoverage": "172/176"
+        "phosphorCoverage": "172/177"
       },
       "normalYear": {
         "volumeM3": 4020922,
-        "volumeCoverage": "172/176",
+        "volumeCoverage": "172/177",
         "codKg": 154928,
-        "codCoverage": "172/176",
+        "codCoverage": "172/177",
         "bodKg": 19873,
-        "bodCoverage": "172/176",
+        "bodCoverage": "172/177",
         "nitrogenKg": 6334,
-        "nitrogenCoverage": "172/176",
+        "nitrogenCoverage": "172/177",
         "phosphorKg": 829.86,
-        "phosphorCoverage": "172/176"
+        "phosphorCoverage": "172/177"
       }
     },
     "Søbylejet v. 27": {
@@ -2918,73 +2996,73 @@
       }
     },
     "Sø v. Nissum Fjord": {
-      "outletsMatched": 283,
+      "outletsMatched": 282,
       "viaOwnCatchment": 0,
-      "viaUpstream": 283,
+      "viaUpstream": 282,
       "qualityCodeCounts": {
         "0": 24,
         "1": 13,
-        "2": 236,
+        "2": 235,
         "3": 10
       },
       "concretYear": {
-        "volumeM3": 6296991,
-        "volumeCoverage": "283/283",
-        "codKg": 281230,
-        "codCoverage": "273/283",
-        "bodKg": 39887,
-        "bodCoverage": "273/283",
-        "nitrogenKg": 13323,
-        "nitrogenCoverage": "273/283",
-        "phosphorKg": 1748.6,
-        "phosphorCoverage": "273/283"
+        "volumeM3": 6293662,
+        "volumeCoverage": "282/282",
+        "codKg": 280631,
+        "codCoverage": "272/282",
+        "bodKg": 39787,
+        "bodCoverage": "272/282",
+        "nitrogenKg": 13283,
+        "nitrogenCoverage": "272/282",
+        "phosphorKg": 1741.6,
+        "phosphorCoverage": "272/282"
       },
       "normalYear": {
-        "volumeM3": 7247605,
-        "volumeCoverage": "273/283",
-        "codKg": 296675,
-        "codCoverage": "273/283",
-        "bodKg": 41717,
-        "bodCoverage": "273/283",
-        "nitrogenKg": 13525,
-        "nitrogenCoverage": "273/283",
-        "phosphorKg": 1684.96,
-        "phosphorCoverage": "273/283"
+        "volumeM3": 7243721,
+        "volumeCoverage": "272/282",
+        "codKg": 295976,
+        "codCoverage": "272/282",
+        "bodKg": 41600,
+        "bodCoverage": "272/282",
+        "nitrogenKg": 13478,
+        "nitrogenCoverage": "272/282",
+        "phosphorKg": 1677.19,
+        "phosphorCoverage": "272/282"
       }
     },
     "Fibo Sø": {
-      "outletsMatched": 26,
+      "outletsMatched": 25,
       "viaOwnCatchment": 4,
-      "viaUpstream": 22,
+      "viaUpstream": 21,
       "qualityCodeCounts": {
         "0": 0,
-        "1": 2,
+        "1": 1,
         "2": 24,
         "3": 0
       },
       "concretYear": {
         "volumeM3": 331068,
-        "volumeCoverage": "26/26",
+        "volumeCoverage": "25/25",
         "codKg": 19250,
-        "codCoverage": "26/26",
+        "codCoverage": "25/25",
         "bodKg": 2698,
-        "bodCoverage": "26/26",
+        "bodCoverage": "25/25",
         "nitrogenKg": 1079,
-        "nitrogenCoverage": "26/26",
+        "nitrogenCoverage": "25/25",
         "phosphorKg": 155.86,
-        "phosphorCoverage": "26/26"
+        "phosphorCoverage": "25/25"
       },
       "normalYear": {
         "volumeM3": 329417,
-        "volumeCoverage": "26/26",
+        "volumeCoverage": "25/25",
         "codKg": 14120,
-        "codCoverage": "26/26",
+        "codCoverage": "25/25",
         "bodKg": 1785,
-        "bodCoverage": "26/26",
+        "bodCoverage": "25/25",
         "nitrogenKg": 730,
-        "nitrogenCoverage": "26/26",
+        "nitrogenCoverage": "25/25",
         "phosphorKg": 109.34,
-        "phosphorCoverage": "26/26"
+        "phosphorCoverage": "25/25"
       }
     },
     "Gravet sø 1 øst for Vigsø": {
@@ -3023,38 +3101,38 @@
       }
     },
     "Sø ved Klåbygård 16A": {
-      "outletsMatched": 119,
+      "outletsMatched": 120,
       "viaOwnCatchment": 2,
-      "viaUpstream": 117,
+      "viaUpstream": 118,
       "qualityCodeCounts": {
         "0": 19,
         "1": 5,
         "2": 95,
-        "3": 0
+        "3": 1
       },
       "concretYear": {
         "volumeM3": 1571014,
-        "volumeCoverage": "119/119",
+        "volumeCoverage": "120/120",
         "codKg": 76155,
-        "codCoverage": "119/119",
+        "codCoverage": "119/120",
         "bodKg": 9905,
-        "bodCoverage": "119/119",
+        "bodCoverage": "119/120",
         "nitrogenKg": 3485,
-        "nitrogenCoverage": "119/119",
+        "nitrogenCoverage": "119/120",
         "phosphorKg": 491.71,
-        "phosphorCoverage": "119/119"
+        "phosphorCoverage": "119/120"
       },
       "normalYear": {
         "volumeM3": 1720211,
-        "volumeCoverage": "119/119",
+        "volumeCoverage": "119/120",
         "codKg": 85190,
-        "codCoverage": "119/119",
+        "codCoverage": "119/120",
         "bodKg": 11132,
-        "bodCoverage": "119/119",
+        "bodCoverage": "119/120",
         "nitrogenKg": 3925,
-        "nitrogenCoverage": "119/119",
+        "nitrogenCoverage": "119/120",
         "phosphorKg": 559.38,
-        "phosphorCoverage": "119/119"
+        "phosphorCoverage": "119/120"
       }
     },
     "Barnsø": {
@@ -3513,38 +3591,38 @@
       }
     },
     "Pyritsøen": {
-      "outletsMatched": 19,
-      "viaOwnCatchment": 2,
-      "viaUpstream": 17,
+      "outletsMatched": 29,
+      "viaOwnCatchment": 3,
+      "viaUpstream": 26,
       "qualityCodeCounts": {
         "0": 0,
         "1": 0,
-        "2": 19,
-        "3": 0
+        "2": 17,
+        "3": 12
       },
       "concretYear": {
-        "volumeM3": 153087,
-        "volumeCoverage": "19/19",
-        "codKg": 14863,
-        "codCoverage": "19/19",
-        "bodKg": 2278,
-        "bodCoverage": "19/19",
-        "nitrogenKg": 882,
-        "nitrogenCoverage": "19/19",
-        "phosphorKg": 143.76,
-        "phosphorCoverage": "19/19"
+        "volumeM3": 150823,
+        "volumeCoverage": "29/29",
+        "codKg": 14596,
+        "codCoverage": "17/29",
+        "bodKg": 2233,
+        "bodCoverage": "17/29",
+        "nitrogenKg": 859,
+        "nitrogenCoverage": "17/29",
+        "phosphorKg": 139.56,
+        "phosphorCoverage": "17/29"
       },
       "normalYear": {
-        "volumeM3": 165737,
-        "volumeCoverage": "19/19",
-        "codKg": 16627,
-        "codCoverage": "19/19",
-        "bodKg": 2568,
-        "bodCoverage": "19/19",
-        "nitrogenKg": 994,
-        "nitrogenCoverage": "19/19",
-        "phosphorKg": 162.69,
-        "phosphorCoverage": "19/19"
+        "volumeM3": 156918,
+        "volumeCoverage": "17/29",
+        "codKg": 15185,
+        "codCoverage": "17/29",
+        "bodKg": 2327,
+        "bodCoverage": "17/29",
+        "nitrogenKg": 893,
+        "nitrogenCoverage": "17/29",
+        "phosphorKg": 145.03,
+        "phosphorCoverage": "17/29"
       }
     },
     "Uge Sø 3": {
@@ -3653,38 +3731,38 @@
       }
     },
     "Florig Sø": {
-      "outletsMatched": 403,
+      "outletsMatched": 404,
       "viaOwnCatchment": 1,
-      "viaUpstream": 402,
+      "viaUpstream": 403,
       "qualityCodeCounts": {
         "0": 35,
-        "1": 68,
+        "1": 67,
         "2": 288,
-        "3": 12
+        "3": 14
       },
       "concretYear": {
         "volumeM3": 8377942,
-        "volumeCoverage": "403/403",
+        "volumeCoverage": "404/404",
         "codKg": 468351,
-        "codCoverage": "391/403",
+        "codCoverage": "390/404",
         "bodKg": 65735,
-        "bodCoverage": "391/403",
+        "bodCoverage": "390/404",
         "nitrogenKg": 23553,
-        "nitrogenCoverage": "391/403",
+        "nitrogenCoverage": "390/404",
         "phosphorKg": 3433.1,
-        "phosphorCoverage": "391/403"
+        "phosphorCoverage": "390/404"
       },
       "normalYear": {
         "volumeM3": 9000334,
-        "volumeCoverage": "390/403",
+        "volumeCoverage": "389/404",
         "codKg": 491290,
-        "codCoverage": "390/403",
+        "codCoverage": "389/404",
         "bodKg": 68629,
-        "bodCoverage": "390/403",
+        "bodCoverage": "389/404",
         "nitrogenKg": 24511,
-        "nitrogenCoverage": "390/403",
+        "nitrogenCoverage": "389/404",
         "phosphorKg": 3613.33,
-        "phosphorCoverage": "390/403"
+        "phosphorCoverage": "389/404"
       }
     },
     "Arnborg badesø": {
@@ -4073,38 +4151,38 @@
       }
     },
     "Poltekræmmerlavningen": {
-      "outletsMatched": 166,
+      "outletsMatched": 167,
       "viaOwnCatchment": 20,
-      "viaUpstream": 146,
+      "viaUpstream": 147,
       "qualityCodeCounts": {
         "0": 22,
         "1": 9,
         "2": 133,
-        "3": 2
+        "3": 3
       },
       "concretYear": {
         "volumeM3": 2002273,
-        "volumeCoverage": "166/166",
+        "volumeCoverage": "167/167",
         "codKg": 99488,
-        "codCoverage": "164/166",
+        "codCoverage": "164/167",
         "bodKg": 13263,
-        "bodCoverage": "164/166",
+        "bodCoverage": "164/167",
         "nitrogenKg": 4659,
-        "nitrogenCoverage": "164/166",
+        "nitrogenCoverage": "164/167",
         "phosphorKg": 659.39,
-        "phosphorCoverage": "164/166"
+        "phosphorCoverage": "164/167"
       },
       "normalYear": {
         "volumeM3": 2161223,
-        "volumeCoverage": "164/166",
+        "volumeCoverage": "164/167",
         "codKg": 109463,
-        "codCoverage": "164/166",
+        "codCoverage": "164/167",
         "bodKg": 14660,
-        "bodCoverage": "164/166",
+        "bodCoverage": "164/167",
         "nitrogenKg": 5165,
-        "nitrogenCoverage": "164/166",
+        "nitrogenCoverage": "164/167",
         "phosphorKg": 736.98,
-        "phosphorCoverage": "164/166"
+        "phosphorCoverage": "164/167"
       }
     },
     "Nørre Sø": {
@@ -5053,73 +5131,73 @@
       }
     },
     "Arresø Lillesø 2": {
-      "outletsMatched": 177,
+      "outletsMatched": 180,
       "viaOwnCatchment": 31,
-      "viaUpstream": 146,
+      "viaUpstream": 149,
       "qualityCodeCounts": {
-        "0": 81,
+        "0": 82,
         "1": 37,
         "2": 58,
-        "3": 1
+        "3": 3
       },
       "concretYear": {
-        "volumeM3": 2592116,
-        "volumeCoverage": "177/177",
-        "codKg": 122093,
-        "codCoverage": "176/177",
-        "bodKg": 16821,
-        "bodCoverage": "176/177",
-        "nitrogenKg": 6476,
-        "nitrogenCoverage": "176/177",
-        "phosphorKg": 1099.55,
-        "phosphorCoverage": "176/177"
+        "volumeM3": 2595503,
+        "volumeCoverage": "180/180",
+        "codKg": 122516,
+        "codCoverage": "177/180",
+        "bodKg": 16906,
+        "bodCoverage": "177/180",
+        "nitrogenKg": 6510,
+        "nitrogenCoverage": "177/180",
+        "phosphorKg": 1108.02,
+        "phosphorCoverage": "177/180"
       },
       "normalYear": {
-        "volumeM3": 3385785,
-        "volumeCoverage": "176/177",
-        "codKg": 154092,
-        "codCoverage": "176/177",
-        "bodKg": 23173,
-        "bodCoverage": "176/177",
-        "nitrogenKg": 8570,
-        "nitrogenCoverage": "176/177",
-        "phosphorKg": 1538.76,
-        "phosphorCoverage": "176/177"
+        "volumeM3": 3394842,
+        "volumeCoverage": "177/180",
+        "codKg": 155224,
+        "codCoverage": "177/180",
+        "bodKg": 23399,
+        "bodCoverage": "177/180",
+        "nitrogenKg": 8661,
+        "nitrogenCoverage": "177/180",
+        "phosphorKg": 1561.36,
+        "phosphorCoverage": "177/180"
       }
     },
     "Arresø Lillesø 1": {
-      "outletsMatched": 177,
+      "outletsMatched": 180,
       "viaOwnCatchment": 31,
-      "viaUpstream": 146,
+      "viaUpstream": 149,
       "qualityCodeCounts": {
-        "0": 81,
+        "0": 82,
         "1": 37,
         "2": 58,
-        "3": 1
+        "3": 3
       },
       "concretYear": {
-        "volumeM3": 2592116,
-        "volumeCoverage": "177/177",
-        "codKg": 122093,
-        "codCoverage": "176/177",
-        "bodKg": 16821,
-        "bodCoverage": "176/177",
-        "nitrogenKg": 6476,
-        "nitrogenCoverage": "176/177",
-        "phosphorKg": 1099.55,
-        "phosphorCoverage": "176/177"
+        "volumeM3": 2595503,
+        "volumeCoverage": "180/180",
+        "codKg": 122516,
+        "codCoverage": "177/180",
+        "bodKg": 16906,
+        "bodCoverage": "177/180",
+        "nitrogenKg": 6510,
+        "nitrogenCoverage": "177/180",
+        "phosphorKg": 1108.02,
+        "phosphorCoverage": "177/180"
       },
       "normalYear": {
-        "volumeM3": 3385785,
-        "volumeCoverage": "176/177",
-        "codKg": 154092,
-        "codCoverage": "176/177",
-        "bodKg": 23173,
-        "bodCoverage": "176/177",
-        "nitrogenKg": 8570,
-        "nitrogenCoverage": "176/177",
-        "phosphorKg": 1538.76,
-        "phosphorCoverage": "176/177"
+        "volumeM3": 3394842,
+        "volumeCoverage": "177/180",
+        "codKg": 155224,
+        "codCoverage": "177/180",
+        "bodKg": 23399,
+        "bodCoverage": "177/180",
+        "nitrogenKg": 8661,
+        "nitrogenCoverage": "177/180",
+        "phosphorKg": 1561.36,
+        "phosphorCoverage": "177/180"
       }
     },
     "Mossø": {
@@ -5158,38 +5236,38 @@
       }
     },
     "Lyngager Sø": {
-      "outletsMatched": 105,
+      "outletsMatched": 104,
       "viaOwnCatchment": 8,
-      "viaUpstream": 97,
+      "viaUpstream": 96,
       "qualityCodeCounts": {
-        "0": 68,
+        "0": 67,
         "1": 33,
         "2": 4,
         "3": 0
       },
       "concretYear": {
-        "volumeM3": 924539,
-        "volumeCoverage": "105/105",
-        "codKg": 49837,
-        "codCoverage": "105/105",
-        "bodKg": 6522,
-        "bodCoverage": "105/105",
-        "nitrogenKg": 2262,
-        "nitrogenCoverage": "105/105",
-        "phosphorKg": 333.15,
-        "phosphorCoverage": "105/105"
+        "volumeM3": 910112,
+        "volumeCoverage": "104/104",
+        "codKg": 47240,
+        "codCoverage": "104/104",
+        "bodKg": 6089,
+        "bodCoverage": "104/104",
+        "nitrogenKg": 2089,
+        "nitrogenCoverage": "104/104",
+        "phosphorKg": 304.25,
+        "phosphorCoverage": "104/104"
       },
       "normalYear": {
-        "volumeM3": 1069439,
-        "volumeCoverage": "105/105",
-        "codKg": 55689,
-        "codCoverage": "105/105",
-        "bodKg": 7293,
-        "bodCoverage": "105/105",
-        "nitrogenKg": 2531,
-        "nitrogenCoverage": "105/105",
-        "phosphorKg": 373.62,
-        "phosphorCoverage": "105/105"
+        "volumeM3": 1053142,
+        "volumeCoverage": "104/104",
+        "codKg": 52756,
+        "codCoverage": "104/104",
+        "bodKg": 6804,
+        "bodCoverage": "104/104",
+        "nitrogenKg": 2335,
+        "nitrogenCoverage": "104/104",
+        "phosphorKg": 341.02,
+        "phosphorCoverage": "104/104"
       }
     },
     "Eghøj Sø": {
@@ -5267,21 +5345,21 @@
       "viaOwnCatchment": 6,
       "viaUpstream": 179,
       "qualityCodeCounts": {
-        "0": 22,
-        "1": 31,
+        "0": 21,
+        "1": 32,
         "2": 131,
         "3": 1
       },
       "concretYear": {
-        "volumeM3": 9517771,
+        "volumeM3": 9511721,
         "volumeCoverage": "185/185",
-        "codKg": 489038,
+        "codKg": 487949,
         "codCoverage": "184/185",
-        "bodKg": 60232,
+        "bodKg": 60051,
         "bodCoverage": "184/185",
-        "nitrogenKg": 20316,
+        "nitrogenKg": 20243,
         "nitrogenCoverage": "184/185",
-        "phosphorKg": 3044.73,
+        "phosphorKg": 3032.78,
         "phosphorCoverage": "184/185"
       },
       "normalYear": {
@@ -6103,38 +6181,38 @@
       }
     },
     "Aasedammene": {
-      "outletsMatched": 6,
-      "viaOwnCatchment": 6,
+      "outletsMatched": 8,
+      "viaOwnCatchment": 8,
       "viaUpstream": 0,
       "qualityCodeCounts": {
         "0": 0,
         "1": 0,
         "2": 6,
-        "3": 0
+        "3": 2
       },
       "concretYear": {
         "volumeM3": 13160,
-        "volumeCoverage": "6/6",
+        "volumeCoverage": "8/8",
         "codKg": 1268,
-        "codCoverage": "6/6",
+        "codCoverage": "6/8",
         "bodKg": 195,
-        "bodCoverage": "6/6",
+        "bodCoverage": "6/8",
         "nitrogenKg": 75,
-        "nitrogenCoverage": "6/6",
+        "nitrogenCoverage": "6/8",
         "phosphorKg": 11.8,
-        "phosphorCoverage": "6/6"
+        "phosphorCoverage": "6/8"
       },
       "normalYear": {
         "volumeM3": 24612,
-        "volumeCoverage": "6/6",
+        "volumeCoverage": "6/8",
         "codKg": 3288,
-        "codCoverage": "6/6",
+        "codCoverage": "6/8",
         "bodKg": 531,
-        "bodCoverage": "6/6",
+        "bodCoverage": "6/8",
         "nitrogenKg": 209,
-        "nitrogenCoverage": "6/6",
+        "nitrogenCoverage": "6/8",
         "phosphorKg": 34.6,
-        "phosphorCoverage": "6/6"
+        "phosphorCoverage": "6/8"
       }
     },
     "Fuglsø": {
@@ -6733,38 +6811,38 @@
       }
     },
     "Kaolingraven": {
-      "outletsMatched": 30,
-      "viaOwnCatchment": 11,
-      "viaUpstream": 19,
+      "outletsMatched": 76,
+      "viaOwnCatchment": 47,
+      "viaUpstream": 29,
       "qualityCodeCounts": {
         "0": 0,
         "1": 2,
-        "2": 28,
-        "3": 0
+        "2": 24,
+        "3": 50
       },
       "concretYear": {
-        "volumeM3": 117391,
-        "volumeCoverage": "30/30",
-        "codKg": 8010,
-        "codCoverage": "30/30",
-        "bodKg": 1137,
-        "bodCoverage": "30/30",
-        "nitrogenKg": 423,
-        "nitrogenCoverage": "30/30",
-        "phosphorKg": 67.36,
-        "phosphorCoverage": "30/30"
+        "volumeM3": 114300,
+        "volumeCoverage": "76/76",
+        "codKg": 7593,
+        "codCoverage": "26/76",
+        "bodKg": 1068,
+        "bodCoverage": "26/76",
+        "nitrogenKg": 389,
+        "nitrogenCoverage": "26/76",
+        "phosphorKg": 61.66,
+        "phosphorCoverage": "26/76"
       },
       "normalYear": {
-        "volumeM3": 128638,
-        "volumeCoverage": "30/30",
-        "codKg": 9503,
-        "codCoverage": "30/30",
-        "bodKg": 1381,
-        "bodCoverage": "30/30",
-        "nitrogenKg": 517,
-        "nitrogenCoverage": "30/30",
-        "phosphorKg": 83.34,
-        "phosphorCoverage": "30/30"
+        "volumeM3": 119010,
+        "volumeCoverage": "26/76",
+        "codKg": 7915,
+        "codCoverage": "26/76",
+        "bodKg": 1116,
+        "bodCoverage": "26/76",
+        "nitrogenKg": 406,
+        "nitrogenCoverage": "26/76",
+        "phosphorKg": 64.22,
+        "phosphorCoverage": "26/76"
       }
     },
     "Plethøj Strandsø": {
@@ -7083,73 +7161,73 @@
       }
     },
     "Snorrebakkesøen": {
-      "outletsMatched": 30,
-      "viaOwnCatchment": 11,
-      "viaUpstream": 19,
+      "outletsMatched": 76,
+      "viaOwnCatchment": 47,
+      "viaUpstream": 29,
       "qualityCodeCounts": {
         "0": 0,
         "1": 2,
-        "2": 28,
-        "3": 0
+        "2": 24,
+        "3": 50
       },
       "concretYear": {
-        "volumeM3": 117391,
-        "volumeCoverage": "30/30",
-        "codKg": 8010,
-        "codCoverage": "30/30",
-        "bodKg": 1137,
-        "bodCoverage": "30/30",
-        "nitrogenKg": 423,
-        "nitrogenCoverage": "30/30",
-        "phosphorKg": 67.36,
-        "phosphorCoverage": "30/30"
+        "volumeM3": 114300,
+        "volumeCoverage": "76/76",
+        "codKg": 7593,
+        "codCoverage": "26/76",
+        "bodKg": 1068,
+        "bodCoverage": "26/76",
+        "nitrogenKg": 389,
+        "nitrogenCoverage": "26/76",
+        "phosphorKg": 61.66,
+        "phosphorCoverage": "26/76"
       },
       "normalYear": {
-        "volumeM3": 128638,
-        "volumeCoverage": "30/30",
-        "codKg": 9503,
-        "codCoverage": "30/30",
-        "bodKg": 1381,
-        "bodCoverage": "30/30",
-        "nitrogenKg": 517,
-        "nitrogenCoverage": "30/30",
-        "phosphorKg": 83.34,
-        "phosphorCoverage": "30/30"
+        "volumeM3": 119010,
+        "volumeCoverage": "26/76",
+        "codKg": 7915,
+        "codCoverage": "26/76",
+        "bodKg": 1116,
+        "bodCoverage": "26/76",
+        "nitrogenKg": 406,
+        "nitrogenCoverage": "26/76",
+        "phosphorKg": 64.22,
+        "phosphorCoverage": "26/76"
       }
     },
     "Vådområde ved Skærum Mølle": {
-      "outletsMatched": 291,
+      "outletsMatched": 290,
       "viaOwnCatchment": 8,
-      "viaUpstream": 283,
+      "viaUpstream": 282,
       "qualityCodeCounts": {
         "0": 28,
         "1": 13,
-        "2": 238,
+        "2": 237,
         "3": 12
       },
       "concretYear": {
-        "volumeM3": 6408716,
-        "volumeCoverage": "291/291",
-        "codKg": 300088,
-        "codCoverage": "279/291",
-        "bodKg": 43007,
-        "bodCoverage": "279/291",
-        "nitrogenKg": 14568,
-        "nitrogenCoverage": "279/291",
-        "phosphorKg": 1955.49,
-        "phosphorCoverage": "279/291"
+        "volumeM3": 6405387,
+        "volumeCoverage": "290/290",
+        "codKg": 299489,
+        "codCoverage": "278/290",
+        "bodKg": 42907,
+        "bodCoverage": "278/290",
+        "nitrogenKg": 14528,
+        "nitrogenCoverage": "278/290",
+        "phosphorKg": 1948.49,
+        "phosphorCoverage": "278/290"
       },
       "normalYear": {
-        "volumeM3": 7343290,
-        "volumeCoverage": "279/291",
-        "codKg": 312377,
-        "codCoverage": "279/291",
-        "bodKg": 44307,
-        "bodCoverage": "279/291",
-        "nitrogenKg": 14556,
-        "nitrogenCoverage": "279/291",
-        "phosphorKg": 1856.44,
-        "phosphorCoverage": "279/291"
+        "volumeM3": 7339406,
+        "volumeCoverage": "278/290",
+        "codKg": 311678,
+        "codCoverage": "278/290",
+        "bodKg": 44190,
+        "bodCoverage": "278/290",
+        "nitrogenKg": 14509,
+        "nitrogenCoverage": "278/290",
+        "phosphorKg": 1848.67,
+        "phosphorCoverage": "278/290"
       }
     },
     "Engsøen": {
@@ -7923,38 +8001,38 @@
       }
     },
     "Brandstrup Mose": {
-      "outletsMatched": 76,
+      "outletsMatched": 77,
       "viaOwnCatchment": 0,
-      "viaUpstream": 76,
+      "viaUpstream": 77,
       "qualityCodeCounts": {
         "0": 19,
         "1": 4,
         "2": 47,
-        "3": 6
+        "3": 7
       },
       "concretYear": {
         "volumeM3": 740843,
-        "volumeCoverage": "76/76",
+        "volumeCoverage": "77/77",
         "codKg": 33859,
-        "codCoverage": "70/76",
+        "codCoverage": "70/77",
         "bodKg": 4531,
-        "bodCoverage": "70/76",
+        "bodCoverage": "70/77",
         "nitrogenKg": 1538,
-        "nitrogenCoverage": "70/76",
+        "nitrogenCoverage": "70/77",
         "phosphorKg": 209.98,
-        "phosphorCoverage": "70/76"
+        "phosphorCoverage": "70/77"
       },
       "normalYear": {
         "volumeM3": 894631,
-        "volumeCoverage": "69/76",
+        "volumeCoverage": "69/77",
         "codKg": 41702,
-        "codCoverage": "69/76",
+        "codCoverage": "69/77",
         "bodKg": 5616,
-        "bodCoverage": "69/76",
+        "bodCoverage": "69/77",
         "nitrogenKg": 1915,
-        "nitrogenCoverage": "69/76",
+        "nitrogenCoverage": "69/77",
         "phosphorKg": 263.92,
-        "phosphorCoverage": "69/76"
+        "phosphorCoverage": "69/77"
       }
     },
     "Viskum Sø Vest": {
@@ -8588,73 +8666,73 @@
       }
     },
     "Solsidens Kridtgrav": {
-      "outletsMatched": 105,
+      "outletsMatched": 104,
       "viaOwnCatchment": 19,
-      "viaUpstream": 86,
+      "viaUpstream": 85,
       "qualityCodeCounts": {
         "0": 3,
         "1": 50,
         "2": 47,
-        "3": 5
+        "3": 4
       },
       "concretYear": {
         "volumeM3": 1430066,
-        "volumeCoverage": "105/105",
+        "volumeCoverage": "104/104",
         "codKg": 80716,
-        "codCoverage": "100/105",
+        "codCoverage": "100/104",
         "bodKg": 10798,
-        "bodCoverage": "100/105",
+        "bodCoverage": "100/104",
         "nitrogenKg": 3776,
-        "nitrogenCoverage": "100/105",
+        "nitrogenCoverage": "100/104",
         "phosphorKg": 567.59,
-        "phosphorCoverage": "100/105"
+        "phosphorCoverage": "100/104"
       },
       "normalYear": {
         "volumeM3": 1660778,
-        "volumeCoverage": "100/105",
+        "volumeCoverage": "100/104",
         "codKg": 103997,
-        "codCoverage": "100/105",
+        "codCoverage": "100/104",
         "bodKg": 14361,
-        "bodCoverage": "100/105",
+        "bodCoverage": "100/104",
         "nitrogenKg": 5146,
-        "nitrogenCoverage": "100/105",
+        "nitrogenCoverage": "100/104",
         "phosphorKg": 789.2,
-        "phosphorCoverage": "100/105"
+        "phosphorCoverage": "100/104"
       }
     },
     "Sø N for Skifterne": {
-      "outletsMatched": 385,
+      "outletsMatched": 386,
       "viaOwnCatchment": 0,
-      "viaUpstream": 385,
+      "viaUpstream": 386,
       "qualityCodeCounts": {
         "0": 59,
         "1": 35,
         "2": 280,
-        "3": 11
+        "3": 12
       },
       "concretYear": {
         "volumeM3": 5815591,
-        "volumeCoverage": "385/385",
+        "volumeCoverage": "386/386",
         "codKg": 295956,
-        "codCoverage": "374/385",
+        "codCoverage": "374/386",
         "bodKg": 42122,
-        "bodCoverage": "374/385",
+        "bodCoverage": "374/386",
         "nitrogenKg": 14998,
-        "nitrogenCoverage": "374/385",
+        "nitrogenCoverage": "374/386",
         "phosphorKg": 2090.33,
-        "phosphorCoverage": "374/385"
+        "phosphorCoverage": "374/386"
       },
       "normalYear": {
         "volumeM3": 6054325,
-        "volumeCoverage": "374/385",
+        "volumeCoverage": "374/386",
         "codKg": 297287,
-        "codCoverage": "374/385",
+        "codCoverage": "374/386",
         "bodKg": 41853,
-        "bodCoverage": "374/385",
+        "bodCoverage": "374/386",
         "nitrogenKg": 14825,
-        "nitrogenCoverage": "374/385",
+        "nitrogenCoverage": "374/386",
         "phosphorKg": 2042.41,
-        "phosphorCoverage": "374/385"
+        "phosphorCoverage": "374/386"
       }
     },
     "Skør Sø": {
@@ -9218,73 +9296,73 @@
       }
     },
     "Sortedams Sø Nord": {
-      "outletsMatched": 244,
-      "viaOwnCatchment": 1,
-      "viaUpstream": 243,
+      "outletsMatched": 246,
+      "viaOwnCatchment": 0,
+      "viaUpstream": 246,
       "qualityCodeCounts": {
         "0": 31,
-        "1": 64,
+        "1": 63,
         "2": 147,
-        "3": 2
+        "3": 5
       },
       "concretYear": {
         "volumeM3": 7475673,
-        "volumeCoverage": "244/244",
+        "volumeCoverage": "246/246",
         "codKg": 426049,
-        "codCoverage": "242/244",
+        "codCoverage": "241/246",
         "bodKg": 54621,
-        "bodCoverage": "242/244",
+        "bodCoverage": "241/246",
         "nitrogenKg": 18991,
-        "nitrogenCoverage": "242/244",
+        "nitrogenCoverage": "241/246",
         "phosphorKg": 2929.24,
-        "phosphorCoverage": "242/244"
+        "phosphorCoverage": "241/246"
       },
       "normalYear": {
         "volumeM3": 9054088,
-        "volumeCoverage": "242/244",
+        "volumeCoverage": "241/246",
         "codKg": 512289,
-        "codCoverage": "242/244",
+        "codCoverage": "241/246",
         "bodKg": 65468,
-        "bodCoverage": "242/244",
+        "bodCoverage": "241/246",
         "nitrogenKg": 22712,
-        "nitrogenCoverage": "242/244",
+        "nitrogenCoverage": "241/246",
         "phosphorKg": 3497.38,
-        "phosphorCoverage": "242/244"
+        "phosphorCoverage": "241/246"
       }
     },
     "Sortedams Sø Syd": {
-      "outletsMatched": 244,
-      "viaOwnCatchment": 1,
-      "viaUpstream": 243,
+      "outletsMatched": 246,
+      "viaOwnCatchment": 0,
+      "viaUpstream": 246,
       "qualityCodeCounts": {
         "0": 31,
-        "1": 64,
+        "1": 63,
         "2": 147,
-        "3": 2
+        "3": 5
       },
       "concretYear": {
         "volumeM3": 7475673,
-        "volumeCoverage": "244/244",
+        "volumeCoverage": "246/246",
         "codKg": 426049,
-        "codCoverage": "242/244",
+        "codCoverage": "241/246",
         "bodKg": 54621,
-        "bodCoverage": "242/244",
+        "bodCoverage": "241/246",
         "nitrogenKg": 18991,
-        "nitrogenCoverage": "242/244",
+        "nitrogenCoverage": "241/246",
         "phosphorKg": 2929.24,
-        "phosphorCoverage": "242/244"
+        "phosphorCoverage": "241/246"
       },
       "normalYear": {
         "volumeM3": 9054088,
-        "volumeCoverage": "242/244",
+        "volumeCoverage": "241/246",
         "codKg": 512289,
-        "codCoverage": "242/244",
+        "codCoverage": "241/246",
         "bodKg": 65468,
-        "bodCoverage": "242/244",
+        "bodCoverage": "241/246",
         "nitrogenKg": 22712,
-        "nitrogenCoverage": "242/244",
+        "nitrogenCoverage": "241/246",
         "phosphorKg": 3497.38,
-        "phosphorCoverage": "242/244"
+        "phosphorCoverage": "241/246"
       }
     },
     "Kokkær Vand": {
@@ -10125,6 +10203,41 @@
         "nitrogenCoverage": "6/6",
         "phosphorKg": 46.59,
         "phosphorCoverage": "6/6"
+      }
+    },
+    "Krageø Sø": {
+      "outletsMatched": 105,
+      "viaOwnCatchment": 0,
+      "viaUpstream": 105,
+      "qualityCodeCounts": {
+        "0": 52,
+        "1": 8,
+        "2": 45,
+        "3": 0
+      },
+      "concretYear": {
+        "volumeM3": 2193399,
+        "volumeCoverage": "105/105",
+        "codKg": 117414,
+        "codCoverage": "105/105",
+        "bodKg": 15247,
+        "bodCoverage": "105/105",
+        "nitrogenKg": 5255,
+        "nitrogenCoverage": "105/105",
+        "phosphorKg": 782.35,
+        "phosphorCoverage": "105/105"
+      },
+      "normalYear": {
+        "volumeM3": 2220930,
+        "volumeCoverage": "105/105",
+        "codKg": 117867,
+        "codCoverage": "105/105",
+        "bodKg": 15225,
+        "bodCoverage": "105/105",
+        "nitrogenKg": 5240,
+        "nitrogenCoverage": "105/105",
+        "phosphorKg": 777.63,
+        "phosphorCoverage": "105/105"
       }
     },
     "Ulvekær B": {
@@ -11112,21 +11225,21 @@
       "viaOwnCatchment": 1,
       "viaUpstream": 168,
       "qualityCodeCounts": {
-        "0": 74,
-        "1": 62,
+        "0": 73,
+        "1": 63,
         "2": 30,
         "3": 3
       },
       "concretYear": {
-        "volumeM3": 2655376,
+        "volumeM3": 2649326,
         "volumeCoverage": "169/169",
-        "codKg": 122321,
+        "codKg": 121232,
         "codCoverage": "166/169",
-        "bodKg": 15883,
+        "bodKg": 15702,
         "bodCoverage": "166/169",
-        "nitrogenKg": 5279,
+        "nitrogenKg": 5206,
         "nitrogenCoverage": "166/169",
-        "phosphorKg": 714.12,
+        "phosphorKg": 702.17,
         "phosphorCoverage": "166/169"
       },
       "normalYear": {
@@ -11213,38 +11326,38 @@
       }
     },
     "Bremsbøl Sø": {
-      "outletsMatched": 254,
+      "outletsMatched": 255,
       "viaOwnCatchment": 75,
-      "viaUpstream": 179,
+      "viaUpstream": 180,
       "qualityCodeCounts": {
         "0": 8,
         "1": 7,
         "2": 234,
-        "3": 5
+        "3": 6
       },
       "concretYear": {
         "volumeM3": 3923028,
-        "volumeCoverage": "254/254",
+        "volumeCoverage": "255/255",
         "codKg": 156291,
-        "codCoverage": "249/254",
+        "codCoverage": "249/255",
         "bodKg": 19846,
-        "bodCoverage": "249/254",
+        "bodCoverage": "249/255",
         "nitrogenKg": 6362,
-        "nitrogenCoverage": "249/254",
+        "nitrogenCoverage": "249/255",
         "phosphorKg": 849.74,
-        "phosphorCoverage": "249/254"
+        "phosphorCoverage": "249/255"
       },
       "normalYear": {
         "volumeM3": 4504662,
-        "volumeCoverage": "249/254",
+        "volumeCoverage": "249/255",
         "codKg": 178496,
-        "codCoverage": "249/254",
+        "codCoverage": "249/255",
         "bodKg": 22746,
-        "bodCoverage": "249/254",
+        "bodCoverage": "249/255",
         "nitrogenKg": 7284,
-        "nitrogenCoverage": "249/254",
+        "nitrogenCoverage": "249/255",
         "phosphorKg": 969.99,
-        "phosphorCoverage": "249/254"
+        "phosphorCoverage": "249/255"
       }
     },
     "Bygholm Vejle Midtsø": {
@@ -11388,38 +11501,38 @@
       }
     },
     "Natur sø 162-014": {
-      "outletsMatched": 48,
+      "outletsMatched": 47,
       "viaOwnCatchment": 3,
-      "viaUpstream": 45,
+      "viaUpstream": 44,
       "qualityCodeCounts": {
         "0": 6,
         "1": 10,
         "2": 30,
-        "3": 2
+        "3": 1
       },
       "concretYear": {
         "volumeM3": 687598,
-        "volumeCoverage": "48/48",
+        "volumeCoverage": "47/47",
         "codKg": 32809,
-        "codCoverage": "46/48",
+        "codCoverage": "46/47",
         "bodKg": 4438,
-        "bodCoverage": "46/48",
+        "bodCoverage": "46/47",
         "nitrogenKg": 1520,
-        "nitrogenCoverage": "46/48",
+        "nitrogenCoverage": "46/47",
         "phosphorKg": 230.1,
-        "phosphorCoverage": "46/48"
+        "phosphorCoverage": "46/47"
       },
       "normalYear": {
         "volumeM3": 570566,
-        "volumeCoverage": "46/48",
+        "volumeCoverage": "46/47",
         "codKg": 26137,
-        "codCoverage": "46/48",
+        "codCoverage": "46/47",
         "bodKg": 3496,
-        "bodCoverage": "46/48",
+        "bodCoverage": "46/47",
         "nitrogenKg": 1188,
-        "nitrogenCoverage": "46/48",
+        "nitrogenCoverage": "46/47",
         "phosphorKg": 180.45,
-        "phosphorCoverage": "46/48"
+        "phosphorCoverage": "46/47"
       }
     },
     "Sø v. Keldernæs": {
@@ -11843,38 +11956,38 @@
       }
     },
     "Sjapmose": {
-      "outletsMatched": 166,
+      "outletsMatched": 167,
       "viaOwnCatchment": 20,
-      "viaUpstream": 146,
+      "viaUpstream": 147,
       "qualityCodeCounts": {
         "0": 22,
         "1": 9,
         "2": 133,
-        "3": 2
+        "3": 3
       },
       "concretYear": {
         "volumeM3": 2002273,
-        "volumeCoverage": "166/166",
+        "volumeCoverage": "167/167",
         "codKg": 99488,
-        "codCoverage": "164/166",
+        "codCoverage": "164/167",
         "bodKg": 13263,
-        "bodCoverage": "164/166",
+        "bodCoverage": "164/167",
         "nitrogenKg": 4659,
-        "nitrogenCoverage": "164/166",
+        "nitrogenCoverage": "164/167",
         "phosphorKg": 659.39,
-        "phosphorCoverage": "164/166"
+        "phosphorCoverage": "164/167"
       },
       "normalYear": {
         "volumeM3": 2161223,
-        "volumeCoverage": "164/166",
+        "volumeCoverage": "164/167",
         "codKg": 109463,
-        "codCoverage": "164/166",
+        "codCoverage": "164/167",
         "bodKg": 14660,
-        "bodCoverage": "164/166",
+        "bodCoverage": "164/167",
         "nitrogenKg": 5165,
-        "nitrogenCoverage": "164/166",
+        "nitrogenCoverage": "164/167",
         "phosphorKg": 736.98,
-        "phosphorCoverage": "164/166"
+        "phosphorCoverage": "164/167"
       }
     },
     "Ladegård Sø": {
@@ -11913,38 +12026,38 @@
       }
     },
     "Sneum Digesø": {
-      "outletsMatched": 437,
+      "outletsMatched": 438,
       "viaOwnCatchment": 10,
-      "viaUpstream": 427,
+      "viaUpstream": 428,
       "qualityCodeCounts": {
         "0": 59,
         "1": 49,
         "2": 318,
-        "3": 11
+        "3": 12
       },
       "concretYear": {
         "volumeM3": 7627571,
-        "volumeCoverage": "437/437",
+        "volumeCoverage": "438/438",
         "codKg": 367260,
-        "codCoverage": "426/437",
+        "codCoverage": "426/438",
         "bodKg": 51361,
-        "bodCoverage": "426/437",
+        "bodCoverage": "426/438",
         "nitrogenKg": 18228,
-        "nitrogenCoverage": "426/437",
+        "nitrogenCoverage": "426/438",
         "phosphorKg": 2500.05,
-        "phosphorCoverage": "426/437"
+        "phosphorCoverage": "426/438"
       },
       "normalYear": {
         "volumeM3": 7686204,
-        "volumeCoverage": "426/437",
+        "volumeCoverage": "426/438",
         "codKg": 361507,
-        "codCoverage": "426/437",
+        "codCoverage": "426/438",
         "bodKg": 50177,
-        "bodCoverage": "426/437",
+        "bodCoverage": "426/438",
         "nitrogenKg": 17731,
-        "nitrogenCoverage": "426/437",
+        "nitrogenCoverage": "426/438",
         "phosphorKg": 2411.47,
-        "phosphorCoverage": "426/437"
+        "phosphorCoverage": "426/438"
       }
     },
     "H84-Felsted Vestermark 6": {
@@ -12438,38 +12551,38 @@
       }
     },
     "Sø v. Borreby": {
-      "outletsMatched": 48,
+      "outletsMatched": 47,
       "viaOwnCatchment": 3,
-      "viaUpstream": 45,
+      "viaUpstream": 44,
       "qualityCodeCounts": {
         "0": 6,
         "1": 10,
         "2": 30,
-        "3": 2
+        "3": 1
       },
       "concretYear": {
         "volumeM3": 687598,
-        "volumeCoverage": "48/48",
+        "volumeCoverage": "47/47",
         "codKg": 32809,
-        "codCoverage": "46/48",
+        "codCoverage": "46/47",
         "bodKg": 4438,
-        "bodCoverage": "46/48",
+        "bodCoverage": "46/47",
         "nitrogenKg": 1520,
-        "nitrogenCoverage": "46/48",
+        "nitrogenCoverage": "46/47",
         "phosphorKg": 230.1,
-        "phosphorCoverage": "46/48"
+        "phosphorCoverage": "46/47"
       },
       "normalYear": {
         "volumeM3": 570566,
-        "volumeCoverage": "46/48",
+        "volumeCoverage": "46/47",
         "codKg": 26137,
-        "codCoverage": "46/48",
+        "codCoverage": "46/47",
         "bodKg": 3496,
-        "bodCoverage": "46/48",
+        "bodCoverage": "46/47",
         "nitrogenKg": 1188,
-        "nitrogenCoverage": "46/48",
+        "nitrogenCoverage": "46/47",
         "phosphorKg": 180.45,
-        "phosphorCoverage": "46/48"
+        "phosphorCoverage": "46/47"
       }
     },
     "Lyngmosen, Falkerslev V": {
@@ -13628,73 +13741,73 @@
       }
     },
     "Pebermosen": {
-      "outletsMatched": 62,
+      "outletsMatched": 61,
       "viaOwnCatchment": 22,
-      "viaUpstream": 40,
+      "viaUpstream": 39,
       "qualityCodeCounts": {
         "0": 3,
         "1": 42,
         "2": 12,
-        "3": 5
+        "3": 4
       },
       "concretYear": {
         "volumeM3": 610481,
-        "volumeCoverage": "62/62",
+        "volumeCoverage": "61/61",
         "codKg": 34649,
-        "codCoverage": "57/62",
+        "codCoverage": "57/61",
         "bodKg": 4918,
-        "bodCoverage": "57/62",
+        "bodCoverage": "57/61",
         "nitrogenKg": 1736,
-        "nitrogenCoverage": "57/62",
+        "nitrogenCoverage": "57/61",
         "phosphorKg": 253.19,
-        "phosphorCoverage": "57/62"
+        "phosphorCoverage": "57/61"
       },
       "normalYear": {
         "volumeM3": 732106,
-        "volumeCoverage": "57/62",
+        "volumeCoverage": "57/61",
         "codKg": 51763,
-        "codCoverage": "57/62",
+        "codCoverage": "57/61",
         "bodKg": 7698,
-        "bodCoverage": "57/62",
+        "bodCoverage": "57/61",
         "nitrogenKg": 2831,
-        "nitrogenCoverage": "57/62",
+        "nitrogenCoverage": "57/61",
         "phosphorKg": 436.2,
-        "phosphorCoverage": "57/62"
+        "phosphorCoverage": "57/61"
       }
     },
     "Voerbjerg Lergrav": {
-      "outletsMatched": 93,
+      "outletsMatched": 92,
       "viaOwnCatchment": 9,
-      "viaUpstream": 84,
+      "viaUpstream": 83,
       "qualityCodeCounts": {
         "0": 3,
         "1": 53,
         "2": 32,
-        "3": 5
+        "3": 4
       },
       "concretYear": {
         "volumeM3": 959152,
-        "volumeCoverage": "93/93",
+        "volumeCoverage": "92/92",
         "codKg": 52169,
-        "codCoverage": "88/93",
+        "codCoverage": "88/92",
         "bodKg": 7047,
-        "bodCoverage": "88/93",
+        "bodCoverage": "88/92",
         "nitrogenKg": 2448,
-        "nitrogenCoverage": "88/93",
+        "nitrogenCoverage": "88/92",
         "phosphorKg": 360.06,
-        "phosphorCoverage": "88/93"
+        "phosphorCoverage": "88/92"
       },
       "normalYear": {
         "volumeM3": 1110133,
-        "volumeCoverage": "88/93",
+        "volumeCoverage": "88/92",
         "codKg": 70784,
-        "codCoverage": "88/93",
+        "codCoverage": "88/92",
         "bodKg": 10011,
-        "bodCoverage": "88/93",
+        "bodCoverage": "88/92",
         "nitrogenKg": 3607,
-        "nitrogenCoverage": "88/93",
+        "nitrogenCoverage": "88/92",
         "phosphorKg": 550.2,
-        "phosphorCoverage": "88/93"
+        "phosphorCoverage": "88/92"
       }
     },
     "Flyndersø": {
@@ -14118,38 +14231,38 @@
       }
     },
     "Holtebakke Sø": {
-      "outletsMatched": 183,
+      "outletsMatched": 182,
       "viaOwnCatchment": 1,
-      "viaUpstream": 182,
+      "viaUpstream": 181,
       "qualityCodeCounts": {
         "0": 18,
         "1": 105,
         "2": 24,
-        "3": 36
+        "3": 35
       },
       "concretYear": {
         "volumeM3": 1718068,
-        "volumeCoverage": "183/183",
+        "volumeCoverage": "182/182",
         "codKg": 95231,
-        "codCoverage": "147/183",
+        "codCoverage": "147/182",
         "bodKg": 13406,
-        "bodCoverage": "147/183",
+        "bodCoverage": "147/182",
         "nitrogenKg": 4704,
-        "nitrogenCoverage": "147/183",
+        "nitrogenCoverage": "147/182",
         "phosphorKg": 688.23,
-        "phosphorCoverage": "147/183"
+        "phosphorCoverage": "147/182"
       },
       "normalYear": {
         "volumeM3": 1860240,
-        "volumeCoverage": "147/183",
+        "volumeCoverage": "147/182",
         "codKg": 111532,
-        "codCoverage": "147/183",
+        "codCoverage": "147/182",
         "bodKg": 15995,
-        "bodCoverage": "147/183",
+        "bodCoverage": "147/182",
         "nitrogenKg": 5708,
-        "nitrogenCoverage": "147/183",
+        "nitrogenCoverage": "147/182",
         "phosphorKg": 853.78,
-        "phosphorCoverage": "147/183"
+        "phosphorCoverage": "147/182"
       }
     },
     "Køge Sø": {
@@ -14328,38 +14441,38 @@
       }
     },
     "Smalby Sø, vest": {
-      "outletsMatched": 78,
+      "outletsMatched": 77,
       "viaOwnCatchment": 0,
-      "viaUpstream": 78,
+      "viaUpstream": 77,
       "qualityCodeCounts": {
         "0": 3,
         "1": 47,
         "2": 23,
-        "3": 5
+        "3": 4
       },
       "concretYear": {
         "volumeM3": 785744,
-        "volumeCoverage": "78/78",
+        "volumeCoverage": "77/77",
         "codKg": 42952,
-        "codCoverage": "73/78",
+        "codCoverage": "73/77",
         "bodKg": 5905,
-        "bodCoverage": "73/78",
+        "bodCoverage": "73/77",
         "nitrogenKg": 2060,
-        "nitrogenCoverage": "73/78",
+        "nitrogenCoverage": "73/77",
         "phosphorKg": 302.1,
-        "phosphorCoverage": "73/78"
+        "phosphorCoverage": "73/77"
       },
       "normalYear": {
         "volumeM3": 929495,
-        "volumeCoverage": "73/78",
+        "volumeCoverage": "73/77",
         "codKg": 61133,
-        "codCoverage": "73/78",
+        "codCoverage": "73/77",
         "bodKg": 8812,
-        "bodCoverage": "73/78",
+        "bodCoverage": "73/77",
         "nitrogenKg": 3199,
-        "nitrogenCoverage": "73/78",
+        "nitrogenCoverage": "73/77",
         "phosphorKg": 490.2,
-        "phosphorCoverage": "73/78"
+        "phosphorCoverage": "73/77"
       }
     },
     "Lunderup Sø (råstofsø NV for Rødekro G21)": {
@@ -14503,73 +14616,73 @@
       }
     },
     "Sø i Kongens Mose, Sø 1": {
-      "outletsMatched": 25,
+      "outletsMatched": 26,
       "viaOwnCatchment": 0,
-      "viaUpstream": 25,
+      "viaUpstream": 26,
       "qualityCodeCounts": {
         "0": 2,
         "1": 1,
         "2": 20,
-        "3": 2
+        "3": 3
       },
       "concretYear": {
         "volumeM3": 375948,
-        "volumeCoverage": "25/25",
+        "volumeCoverage": "26/26",
         "codKg": 17323,
-        "codCoverage": "23/25",
+        "codCoverage": "23/26",
         "bodKg": 2200,
-        "bodCoverage": "23/25",
+        "bodCoverage": "23/26",
         "nitrogenKg": 735,
-        "nitrogenCoverage": "23/25",
+        "nitrogenCoverage": "23/26",
         "phosphorKg": 121.62,
-        "phosphorCoverage": "23/25"
+        "phosphorCoverage": "23/26"
       },
       "normalYear": {
         "volumeM3": 411404,
-        "volumeCoverage": "23/25",
+        "volumeCoverage": "23/26",
         "codKg": 18144,
-        "codCoverage": "23/25",
+        "codCoverage": "23/26",
         "bodKg": 2263,
-        "bodCoverage": "23/25",
+        "bodCoverage": "23/26",
         "nitrogenKg": 741,
-        "nitrogenCoverage": "23/25",
+        "nitrogenCoverage": "23/26",
         "phosphorKg": 123.06,
-        "phosphorCoverage": "23/25"
+        "phosphorCoverage": "23/26"
       }
     },
     "Mejlbygård Sø": {
-      "outletsMatched": 52,
+      "outletsMatched": 50,
       "viaOwnCatchment": 3,
-      "viaUpstream": 49,
+      "viaUpstream": 47,
       "qualityCodeCounts": {
         "0": 0,
-        "1": 2,
-        "2": 50,
+        "1": 1,
+        "2": 49,
         "3": 0
       },
       "concretYear": {
-        "volumeM3": 676748,
-        "volumeCoverage": "52/52",
-        "codKg": 32455,
-        "codCoverage": "52/52",
-        "bodKg": 4381,
-        "bodCoverage": "52/52",
-        "nitrogenKg": 1746,
-        "nitrogenCoverage": "52/52",
-        "phosphorKg": 234.47,
-        "phosphorCoverage": "52/52"
+        "volumeM3": 673419,
+        "volumeCoverage": "50/50",
+        "codKg": 31856,
+        "codCoverage": "50/50",
+        "bodKg": 4281,
+        "bodCoverage": "50/50",
+        "nitrogenKg": 1706,
+        "nitrogenCoverage": "50/50",
+        "phosphorKg": 227.47,
+        "phosphorCoverage": "50/50"
       },
       "normalYear": {
-        "volumeM3": 696529,
-        "volumeCoverage": "52/52",
-        "codKg": 29099,
-        "codCoverage": "52/52",
-        "bodKg": 3691,
-        "bodCoverage": "52/52",
-        "nitrogenKg": 1452,
-        "nitrogenCoverage": "52/52",
-        "phosphorKg": 204.64,
-        "phosphorCoverage": "52/52"
+        "volumeM3": 692645,
+        "volumeCoverage": "50/50",
+        "codKg": 28400,
+        "codCoverage": "50/50",
+        "bodKg": 3574,
+        "bodCoverage": "50/50",
+        "nitrogenKg": 1405,
+        "nitrogenCoverage": "50/50",
+        "phosphorKg": 196.87,
+        "phosphorCoverage": "50/50"
       }
     },
     "Sø vest for Arup Vejle": {
@@ -14643,38 +14756,38 @@
       }
     },
     "Uldum Kær Sø 3": {
-      "outletsMatched": 141,
+      "outletsMatched": 143,
       "viaOwnCatchment": 1,
-      "viaUpstream": 140,
+      "viaUpstream": 142,
       "qualityCodeCounts": {
         "0": 12,
         "1": 42,
         "2": 83,
-        "3": 4
+        "3": 6
       },
       "concretYear": {
         "volumeM3": 2006220,
-        "volumeCoverage": "141/141",
+        "volumeCoverage": "143/143",
         "codKg": 102447,
-        "codCoverage": "137/141",
+        "codCoverage": "137/143",
         "bodKg": 12969,
-        "bodCoverage": "137/141",
+        "bodCoverage": "137/143",
         "nitrogenKg": 4433,
-        "nitrogenCoverage": "137/141",
+        "nitrogenCoverage": "137/143",
         "phosphorKg": 657.55,
-        "phosphorCoverage": "137/141"
+        "phosphorCoverage": "137/143"
       },
       "normalYear": {
         "volumeM3": 2299147,
-        "volumeCoverage": "137/141",
+        "volumeCoverage": "137/143",
         "codKg": 114236,
-        "codCoverage": "137/141",
+        "codCoverage": "137/143",
         "bodKg": 14112,
-        "bodCoverage": "137/141",
+        "bodCoverage": "137/143",
         "nitrogenKg": 4946,
-        "nitrogenCoverage": "137/141",
+        "nitrogenCoverage": "137/143",
         "phosphorKg": 741.61,
-        "phosphorCoverage": "137/141"
+        "phosphorCoverage": "137/143"
       }
     },
     "Amholm Sø Syd": {
@@ -14783,38 +14896,38 @@
       }
     },
     "Følstrup Engsø": {
-      "outletsMatched": 7,
-      "viaOwnCatchment": 1,
+      "outletsMatched": 6,
+      "viaOwnCatchment": 0,
       "viaUpstream": 6,
       "qualityCodeCounts": {
         "0": 5,
-        "1": 2,
+        "1": 1,
         "2": 0,
         "3": 0
       },
       "concretYear": {
         "volumeM3": 16785,
-        "volumeCoverage": "7/7",
+        "volumeCoverage": "6/6",
         "codKg": 489,
-        "codCoverage": "7/7",
+        "codCoverage": "6/6",
         "bodKg": 62,
-        "bodCoverage": "7/7",
+        "bodCoverage": "6/6",
         "nitrogenKg": 32,
-        "nitrogenCoverage": "7/7",
+        "nitrogenCoverage": "6/6",
         "phosphorKg": 4.53,
-        "phosphorCoverage": "7/7"
+        "phosphorCoverage": "6/6"
       },
       "normalYear": {
         "volumeM3": 20883,
-        "volumeCoverage": "7/7",
+        "volumeCoverage": "6/6",
         "codKg": 644,
-        "codCoverage": "7/7",
+        "codCoverage": "6/6",
         "bodKg": 84,
-        "bodCoverage": "7/7",
+        "bodCoverage": "6/6",
         "nitrogenKg": 42,
-        "nitrogenCoverage": "7/7",
+        "nitrogenCoverage": "6/6",
         "phosphorKg": 6.43,
-        "phosphorCoverage": "7/7"
+        "phosphorCoverage": "6/6"
       }
     },
     "Holmegårds Mose, Stillehavet": {
@@ -15448,38 +15561,38 @@
       }
     },
     "Ødis Sø": {
-      "outletsMatched": 4,
-      "viaOwnCatchment": 4,
+      "outletsMatched": 5,
+      "viaOwnCatchment": 5,
       "viaUpstream": 0,
       "qualityCodeCounts": {
         "0": 0,
         "1": 0,
         "2": 4,
-        "3": 0
+        "3": 1
       },
       "concretYear": {
         "volumeM3": 11608,
-        "volumeCoverage": "4/4",
+        "volumeCoverage": "5/5",
         "codKg": 608,
-        "codCoverage": "4/4",
+        "codCoverage": "4/5",
         "bodKg": 91,
-        "bodCoverage": "4/4",
+        "bodCoverage": "4/5",
         "nitrogenKg": 40,
-        "nitrogenCoverage": "4/4",
+        "nitrogenCoverage": "4/5",
         "phosphorKg": 5.4,
-        "phosphorCoverage": "4/4"
+        "phosphorCoverage": "4/5"
       },
       "normalYear": {
         "volumeM3": 13604,
-        "volumeCoverage": "4/4",
+        "volumeCoverage": "4/5",
         "codKg": 809,
-        "codCoverage": "4/4",
+        "codCoverage": "4/5",
         "bodKg": 116,
-        "bodCoverage": "4/4",
+        "bodCoverage": "4/5",
         "nitrogenKg": 48,
-        "nitrogenCoverage": "4/4",
+        "nitrogenCoverage": "4/5",
         "phosphorKg": 7.7,
-        "phosphorCoverage": "4/4"
+        "phosphorCoverage": "4/5"
       }
     },
     "Gamst Sø": {
@@ -15693,73 +15806,73 @@
       }
     },
     "Alsønderup Engsø": {
-      "outletsMatched": 61,
+      "outletsMatched": 63,
       "viaOwnCatchment": 2,
-      "viaUpstream": 59,
+      "viaUpstream": 61,
       "qualityCodeCounts": {
         "0": 55,
         "1": 5,
         "2": 1,
-        "3": 0
+        "3": 2
       },
       "concretYear": {
         "volumeM3": 779659,
-        "volumeCoverage": "61/61",
+        "volumeCoverage": "63/63",
         "codKg": 39523,
-        "codCoverage": "61/61",
+        "codCoverage": "61/63",
         "bodKg": 6458,
-        "bodCoverage": "61/61",
+        "bodCoverage": "61/63",
         "nitrogenKg": 2696,
-        "nitrogenCoverage": "61/61",
+        "nitrogenCoverage": "61/63",
         "phosphorKg": 531.43,
-        "phosphorCoverage": "61/61"
+        "phosphorCoverage": "61/63"
       },
       "normalYear": {
         "volumeM3": 1259182,
-        "volumeCoverage": "61/61",
+        "volumeCoverage": "61/63",
         "codKg": 61831,
-        "codCoverage": "61/61",
+        "codCoverage": "61/63",
         "bodKg": 11807,
-        "bodCoverage": "61/61",
+        "bodCoverage": "61/63",
         "nitrogenKg": 4408,
-        "nitrogenCoverage": "61/61",
+        "nitrogenCoverage": "61/63",
         "phosphorKg": 919.73,
-        "phosphorCoverage": "61/61"
+        "phosphorCoverage": "61/63"
       }
     },
     "Årslev Engsø": {
-      "outletsMatched": 476,
+      "outletsMatched": 477,
       "viaOwnCatchment": 23,
-      "viaUpstream": 453,
+      "viaUpstream": 454,
       "qualityCodeCounts": {
         "0": 19,
         "1": 184,
-        "2": 227,
+        "2": 228,
         "3": 46
       },
       "concretYear": {
-        "volumeM3": 10511929,
-        "volumeCoverage": "476/476",
-        "codKg": 373950,
-        "codCoverage": "430/476",
-        "bodKg": 48267,
-        "bodCoverage": "430/476",
-        "nitrogenKg": 15362,
-        "nitrogenCoverage": "430/476",
-        "phosphorKg": 1594.73,
-        "phosphorCoverage": "430/476"
+        "volumeM3": 10512232,
+        "volumeCoverage": "477/477",
+        "codKg": 374005,
+        "codCoverage": "431/477",
+        "bodKg": 48276,
+        "bodCoverage": "431/477",
+        "nitrogenKg": 15366,
+        "nitrogenCoverage": "431/477",
+        "phosphorKg": 1595.73,
+        "phosphorCoverage": "431/477"
       },
       "normalYear": {
         "volumeM3": 11978949,
-        "volumeCoverage": "430/476",
+        "volumeCoverage": "431/477",
         "codKg": 428212,
-        "codCoverage": "430/476",
+        "codCoverage": "431/477",
         "bodKg": 55641,
-        "bodCoverage": "430/476",
+        "bodCoverage": "431/477",
         "nitrogenKg": 17798,
-        "nitrogenCoverage": "430/476",
+        "nitrogenCoverage": "431/477",
         "phosphorKg": 1864.48,
-        "phosphorCoverage": "430/476"
+        "phosphorCoverage": "431/477"
       }
     },
     "Fussing Sø": {
@@ -16183,73 +16296,73 @@
       }
     },
     "Sundby Sø": {
-      "outletsMatched": 19,
+      "outletsMatched": 18,
       "viaOwnCatchment": 10,
-      "viaUpstream": 9,
+      "viaUpstream": 8,
       "qualityCodeCounts": {
         "0": 2,
-        "1": 5,
+        "1": 4,
         "2": 11,
         "3": 1
       },
       "concretYear": {
         "volumeM3": 183251,
-        "volumeCoverage": "19/19",
+        "volumeCoverage": "18/18",
         "codKg": 10596,
-        "codCoverage": "18/19",
+        "codCoverage": "17/18",
         "bodKg": 1647,
-        "bodCoverage": "18/19",
+        "bodCoverage": "17/18",
         "nitrogenKg": 588,
-        "nitrogenCoverage": "18/19",
+        "nitrogenCoverage": "17/18",
         "phosphorKg": 83.82,
-        "phosphorCoverage": "18/19"
+        "phosphorCoverage": "17/18"
       },
       "normalYear": {
         "volumeM3": 212444,
-        "volumeCoverage": "18/19",
+        "volumeCoverage": "17/18",
         "codKg": 11539,
-        "codCoverage": "18/19",
+        "codCoverage": "17/18",
         "bodKg": 1781,
-        "bodCoverage": "18/19",
+        "bodCoverage": "17/18",
         "nitrogenKg": 627,
-        "nitrogenCoverage": "18/19",
+        "nitrogenCoverage": "17/18",
         "phosphorKg": 87.74,
-        "phosphorCoverage": "18/19"
+        "phosphorCoverage": "17/18"
       }
     },
     "Smalby Sø, øst": {
-      "outletsMatched": 78,
+      "outletsMatched": 77,
       "viaOwnCatchment": 0,
-      "viaUpstream": 78,
+      "viaUpstream": 77,
       "qualityCodeCounts": {
         "0": 3,
         "1": 47,
         "2": 23,
-        "3": 5
+        "3": 4
       },
       "concretYear": {
         "volumeM3": 785744,
-        "volumeCoverage": "78/78",
+        "volumeCoverage": "77/77",
         "codKg": 42952,
-        "codCoverage": "73/78",
+        "codCoverage": "73/77",
         "bodKg": 5905,
-        "bodCoverage": "73/78",
+        "bodCoverage": "73/77",
         "nitrogenKg": 2060,
-        "nitrogenCoverage": "73/78",
+        "nitrogenCoverage": "73/77",
         "phosphorKg": 302.1,
-        "phosphorCoverage": "73/78"
+        "phosphorCoverage": "73/77"
       },
       "normalYear": {
         "volumeM3": 929495,
-        "volumeCoverage": "73/78",
+        "volumeCoverage": "73/77",
         "codKg": 61133,
-        "codCoverage": "73/78",
+        "codCoverage": "73/77",
         "bodKg": 8812,
-        "bodCoverage": "73/78",
+        "bodCoverage": "73/77",
         "nitrogenKg": 3199,
-        "nitrogenCoverage": "73/78",
+        "nitrogenCoverage": "73/77",
         "phosphorKg": 490.2,
-        "phosphorCoverage": "73/78"
+        "phosphorCoverage": "73/77"
       }
     },
     "Ramten Sø": {
@@ -16323,38 +16436,38 @@
       }
     },
     "Knud Sø": {
-      "outletsMatched": 17,
-      "viaOwnCatchment": 17,
+      "outletsMatched": 18,
+      "viaOwnCatchment": 18,
       "viaUpstream": 0,
       "qualityCodeCounts": {
         "0": 3,
-        "1": 1,
+        "1": 2,
         "2": 7,
         "3": 6
       },
       "concretYear": {
         "volumeM3": 101072,
-        "volumeCoverage": "17/17",
+        "volumeCoverage": "18/18",
         "codKg": 8373,
-        "codCoverage": "11/17",
+        "codCoverage": "12/18",
         "bodKg": 1239,
-        "bodCoverage": "11/17",
+        "bodCoverage": "12/18",
         "nitrogenKg": 467,
-        "nitrogenCoverage": "11/17",
+        "nitrogenCoverage": "12/18",
         "phosphorKg": 74.09,
-        "phosphorCoverage": "11/17"
+        "phosphorCoverage": "12/18"
       },
       "normalYear": {
         "volumeM3": 90700,
-        "volumeCoverage": "11/17",
+        "volumeCoverage": "12/18",
         "codKg": 8103,
-        "codCoverage": "11/17",
+        "codCoverage": "12/18",
         "bodKg": 1219,
-        "bodCoverage": "11/17",
+        "bodCoverage": "12/18",
         "nitrogenKg": 461,
-        "nitrogenCoverage": "11/17",
+        "nitrogenCoverage": "12/18",
         "phosphorKg": 74.19,
-        "phosphorCoverage": "11/17"
+        "phosphorCoverage": "12/18"
       }
     },
     "Svanesø": {
@@ -16603,38 +16716,38 @@
       }
     },
     "Esrum Sø": {
-      "outletsMatched": 48,
-      "viaOwnCatchment": 16,
+      "outletsMatched": 49,
+      "viaOwnCatchment": 17,
       "viaUpstream": 32,
       "qualityCodeCounts": {
         "0": 16,
         "1": 29,
         "2": 3,
-        "3": 0
+        "3": 1
       },
       "concretYear": {
         "volumeM3": 431169,
-        "volumeCoverage": "48/48",
+        "volumeCoverage": "49/49",
         "codKg": 20268,
-        "codCoverage": "48/48",
+        "codCoverage": "48/49",
         "bodKg": 2523,
-        "bodCoverage": "48/48",
+        "bodCoverage": "48/49",
         "nitrogenKg": 871,
-        "nitrogenCoverage": "48/48",
+        "nitrogenCoverage": "48/49",
         "phosphorKg": 127,
-        "phosphorCoverage": "48/48"
+        "phosphorCoverage": "48/49"
       },
       "normalYear": {
         "volumeM3": 607498,
-        "volumeCoverage": "48/48",
+        "volumeCoverage": "48/49",
         "codKg": 28751,
-        "codCoverage": "48/48",
+        "codCoverage": "48/49",
         "bodKg": 3695,
-        "bodCoverage": "48/48",
+        "bodCoverage": "48/49",
         "nitrogenKg": 1259,
-        "nitrogenCoverage": "48/48",
+        "nitrogenCoverage": "48/49",
         "phosphorKg": 185.31,
-        "phosphorCoverage": "48/48"
+        "phosphorCoverage": "48/49"
       }
     },
     "Farum Sø": {
@@ -16740,6 +16853,41 @@
         "nitrogenCoverage": "5/5",
         "phosphorKg": 3.94,
         "phosphorCoverage": "5/5"
+      }
+    },
+    "Hammersø": {
+      "outletsMatched": 1,
+      "viaOwnCatchment": 1,
+      "viaUpstream": 0,
+      "qualityCodeCounts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 1
+      },
+      "concretYear": {
+        "volumeM3": 0,
+        "volumeCoverage": "1/1",
+        "codKg": 0,
+        "codCoverage": "0/1",
+        "bodKg": 0,
+        "bodCoverage": "0/1",
+        "nitrogenKg": 0,
+        "nitrogenCoverage": "0/1",
+        "phosphorKg": 0,
+        "phosphorCoverage": "0/1"
+      },
+      "normalYear": {
+        "volumeM3": 0,
+        "volumeCoverage": "0/1",
+        "codKg": 0,
+        "codCoverage": "0/1",
+        "bodKg": 0,
+        "bodCoverage": "0/1",
+        "nitrogenKg": 0,
+        "nitrogenCoverage": "0/1",
+        "phosphorKg": 0,
+        "phosphorCoverage": "0/1"
       }
     },
     "Ralsøen (råstofsø SV for Rødekro G30)": {
@@ -16918,38 +17066,38 @@
       }
     },
     "Arreskov Sø": {
-      "outletsMatched": 4,
-      "viaOwnCatchment": 4,
+      "outletsMatched": 3,
+      "viaOwnCatchment": 3,
       "viaUpstream": 0,
       "qualityCodeCounts": {
         "0": 1,
-        "1": 1,
+        "1": 0,
         "2": 2,
         "3": 0
       },
       "concretYear": {
         "volumeM3": 39930,
-        "volumeCoverage": "4/4",
+        "volumeCoverage": "3/3",
         "codKg": 2161,
-        "codCoverage": "4/4",
+        "codCoverage": "3/3",
         "bodKg": 270,
-        "bodCoverage": "4/4",
+        "bodCoverage": "3/3",
         "nitrogenKg": 93,
-        "nitrogenCoverage": "4/4",
+        "nitrogenCoverage": "3/3",
         "phosphorKg": 14.16,
-        "phosphorCoverage": "4/4"
+        "phosphorCoverage": "3/3"
       },
       "normalYear": {
         "volumeM3": 41278,
-        "volumeCoverage": "4/4",
+        "volumeCoverage": "3/3",
         "codKg": 2240,
-        "codCoverage": "4/4",
+        "codCoverage": "3/3",
         "bodKg": 281,
-        "bodCoverage": "4/4",
+        "bodCoverage": "3/3",
         "nitrogenKg": 96,
-        "nitrogenCoverage": "4/4",
+        "nitrogenCoverage": "3/3",
         "phosphorKg": 14.71,
-        "phosphorCoverage": "4/4"
+        "phosphorCoverage": "3/3"
       }
     },
     "Vessø": {
@@ -18073,38 +18221,38 @@
       }
     },
     "Kolding Slotssø": {
-      "outletsMatched": 205,
+      "outletsMatched": 208,
       "viaOwnCatchment": 29,
-      "viaUpstream": 176,
+      "viaUpstream": 179,
       "qualityCodeCounts": {
         "0": 36,
         "1": 35,
         "2": 132,
-        "3": 2
+        "3": 5
       },
       "concretYear": {
         "volumeM3": 3508454,
-        "volumeCoverage": "205/205",
+        "volumeCoverage": "208/208",
         "codKg": 128345,
-        "codCoverage": "203/205",
+        "codCoverage": "203/208",
         "bodKg": 17580,
-        "bodCoverage": "203/205",
+        "bodCoverage": "203/208",
         "nitrogenKg": 7328,
-        "nitrogenCoverage": "203/205",
+        "nitrogenCoverage": "203/208",
         "phosphorKg": 854.82,
-        "phosphorCoverage": "203/205"
+        "phosphorCoverage": "203/208"
       },
       "normalYear": {
         "volumeM3": 4083787,
-        "volumeCoverage": "203/205",
+        "volumeCoverage": "203/208",
         "codKg": 151796,
-        "codCoverage": "203/205",
+        "codCoverage": "203/208",
         "bodKg": 20424,
-        "bodCoverage": "203/205",
+        "bodCoverage": "203/208",
         "nitrogenKg": 8222,
-        "nitrogenCoverage": "203/205",
+        "nitrogenCoverage": "203/208",
         "phosphorKg": 974.03,
-        "phosphorCoverage": "203/205"
+        "phosphorCoverage": "203/208"
       }
     },
     "Søgård Sø": {
@@ -18703,38 +18851,38 @@
       }
     },
     "Rands Fjord": {
-      "outletsMatched": 108,
+      "outletsMatched": 106,
       "viaOwnCatchment": 4,
-      "viaUpstream": 104,
+      "viaUpstream": 102,
       "qualityCodeCounts": {
         "0": 9,
-        "1": 51,
-        "2": 46,
+        "1": 50,
+        "2": 45,
         "3": 2
       },
       "concretYear": {
-        "volumeM3": 2972693,
-        "volumeCoverage": "108/108",
-        "codKg": 117970,
-        "codCoverage": "106/108",
-        "bodKg": 16125,
-        "bodCoverage": "106/108",
-        "nitrogenKg": 5231,
-        "nitrogenCoverage": "106/108",
-        "phosphorKg": 637.86,
-        "phosphorCoverage": "106/108"
+        "volumeM3": 2961241,
+        "volumeCoverage": "106/106",
+        "codKg": 117655,
+        "codCoverage": "104/106",
+        "bodKg": 16077,
+        "bodCoverage": "104/106",
+        "nitrogenKg": 5218,
+        "nitrogenCoverage": "104/106",
+        "phosphorKg": 636.83,
+        "phosphorCoverage": "104/106"
       },
       "normalYear": {
-        "volumeM3": 3425251,
-        "volumeCoverage": "106/108",
-        "codKg": 135808,
-        "codCoverage": "106/108",
-        "bodKg": 18668,
-        "bodCoverage": "106/108",
-        "nitrogenKg": 6101,
-        "nitrogenCoverage": "106/108",
-        "phosphorKg": 739.96,
-        "phosphorCoverage": "106/108"
+        "volumeM3": 3412398,
+        "volumeCoverage": "104/106",
+        "codKg": 135455,
+        "codCoverage": "104/106",
+        "bodKg": 18614,
+        "bodCoverage": "104/106",
+        "nitrogenKg": 6086,
+        "nitrogenCoverage": "104/106",
+        "phosphorKg": 738.8,
+        "phosphorCoverage": "104/106"
       }
     },
     "Nørresø ved Maribo": {
@@ -18773,38 +18921,38 @@
       }
     },
     "Skudeløbet": {
-      "outletsMatched": 47,
+      "outletsMatched": 46,
       "viaOwnCatchment": 0,
-      "viaUpstream": 47,
+      "viaUpstream": 46,
       "qualityCodeCounts": {
         "0": 7,
-        "1": 16,
+        "1": 15,
         "2": 20,
         "3": 4
       },
       "concretYear": {
         "volumeM3": 942566,
-        "volumeCoverage": "47/47",
+        "volumeCoverage": "46/46",
         "codKg": 57080,
-        "codCoverage": "43/47",
+        "codCoverage": "42/46",
         "bodKg": 8760,
-        "bodCoverage": "43/47",
+        "bodCoverage": "42/46",
         "nitrogenKg": 3152,
-        "nitrogenCoverage": "43/47",
+        "nitrogenCoverage": "42/46",
         "phosphorKg": 457.71,
-        "phosphorCoverage": "43/47"
+        "phosphorCoverage": "42/46"
       },
       "normalYear": {
         "volumeM3": 752692,
-        "volumeCoverage": "43/47",
+        "volumeCoverage": "42/46",
         "codKg": 28838,
-        "codCoverage": "43/47",
+        "codCoverage": "42/46",
         "bodKg": 4008,
-        "bodCoverage": "43/47",
+        "bodCoverage": "42/46",
         "nitrogenKg": 1270,
-        "nitrogenCoverage": "43/47",
+        "nitrogenCoverage": "42/46",
         "phosphorKg": 150.75,
-        "phosphorCoverage": "43/47"
+        "phosphorCoverage": "42/46"
       }
     },
     "Sorø Sø": {
@@ -18878,38 +19026,38 @@
       }
     },
     "Peblingesø": {
-      "outletsMatched": 244,
-      "viaOwnCatchment": 1,
-      "viaUpstream": 243,
+      "outletsMatched": 246,
+      "viaOwnCatchment": 0,
+      "viaUpstream": 246,
       "qualityCodeCounts": {
         "0": 31,
-        "1": 64,
+        "1": 63,
         "2": 147,
-        "3": 2
+        "3": 5
       },
       "concretYear": {
         "volumeM3": 7475673,
-        "volumeCoverage": "244/244",
+        "volumeCoverage": "246/246",
         "codKg": 426049,
-        "codCoverage": "242/244",
+        "codCoverage": "241/246",
         "bodKg": 54621,
-        "bodCoverage": "242/244",
+        "bodCoverage": "241/246",
         "nitrogenKg": 18991,
-        "nitrogenCoverage": "242/244",
+        "nitrogenCoverage": "241/246",
         "phosphorKg": 2929.24,
-        "phosphorCoverage": "242/244"
+        "phosphorCoverage": "241/246"
       },
       "normalYear": {
         "volumeM3": 9054088,
-        "volumeCoverage": "242/244",
+        "volumeCoverage": "241/246",
         "codKg": 512289,
-        "codCoverage": "242/244",
+        "codCoverage": "241/246",
         "bodKg": 65468,
-        "bodCoverage": "242/244",
+        "bodCoverage": "241/246",
         "nitrogenKg": 22712,
-        "nitrogenCoverage": "242/244",
+        "nitrogenCoverage": "241/246",
         "phosphorKg": 3497.38,
-        "phosphorCoverage": "242/244"
+        "phosphorCoverage": "241/246"
       }
     },
     "Stengård Sø": {
@@ -19298,38 +19446,38 @@
       }
     },
     "Holmesø": {
-      "outletsMatched": 230,
+      "outletsMatched": 231,
       "viaOwnCatchment": 14,
-      "viaUpstream": 216,
+      "viaUpstream": 217,
       "qualityCodeCounts": {
         "0": 28,
         "1": 50,
         "2": 150,
-        "3": 2
+        "3": 3
       },
       "concretYear": {
         "volumeM3": 7945655,
-        "volumeCoverage": "230/230",
+        "volumeCoverage": "231/231",
         "codKg": 448811,
-        "codCoverage": "228/230",
+        "codCoverage": "228/231",
         "bodKg": 57330,
-        "bodCoverage": "228/230",
+        "bodCoverage": "228/231",
         "nitrogenKg": 19890,
-        "nitrogenCoverage": "228/230",
+        "nitrogenCoverage": "228/231",
         "phosphorKg": 3065.04,
-        "phosphorCoverage": "228/230"
+        "phosphorCoverage": "228/231"
       },
       "normalYear": {
         "volumeM3": 9686688,
-        "volumeCoverage": "228/230",
+        "volumeCoverage": "228/231",
         "codKg": 540182,
-        "codCoverage": "228/230",
+        "codCoverage": "228/231",
         "bodKg": 68599,
-        "bodCoverage": "228/230",
+        "bodCoverage": "228/231",
         "nitrogenKg": 23707,
-        "nitrogenCoverage": "228/230",
+        "nitrogenCoverage": "228/231",
         "phosphorKg": 3642.32,
-        "phosphorCoverage": "228/230"
+        "phosphorCoverage": "228/231"
       }
     },
     "Lønnerup Fjord": {
@@ -19508,38 +19656,38 @@
       }
     },
     "Silkeborg Langsø øst": {
-      "outletsMatched": 102,
-      "viaOwnCatchment": 87,
+      "outletsMatched": 103,
+      "viaOwnCatchment": 88,
       "viaUpstream": 15,
       "qualityCodeCounts": {
         "0": 7,
         "1": 6,
         "2": 87,
-        "3": 2
+        "3": 3
       },
       "concretYear": {
         "volumeM3": 1764131,
-        "volumeCoverage": "102/102",
+        "volumeCoverage": "103/103",
         "codKg": 67221,
-        "codCoverage": "100/102",
+        "codCoverage": "100/103",
         "bodKg": 9010,
-        "bodCoverage": "100/102",
+        "bodCoverage": "100/103",
         "nitrogenKg": 2906,
-        "nitrogenCoverage": "100/102",
+        "nitrogenCoverage": "100/103",
         "phosphorKg": 354.07,
-        "phosphorCoverage": "100/102"
+        "phosphorCoverage": "100/103"
       },
       "normalYear": {
         "volumeM3": 2119459,
-        "volumeCoverage": "99/102",
+        "volumeCoverage": "99/103",
         "codKg": 80727,
-        "codCoverage": "99/102",
+        "codCoverage": "99/103",
         "bodKg": 10823,
-        "bodCoverage": "99/102",
+        "bodCoverage": "99/103",
         "nitrogenKg": 3490,
-        "nitrogenCoverage": "99/102",
+        "nitrogenCoverage": "99/103",
         "phosphorKg": 420.97,
-        "phosphorCoverage": "99/102"
+        "phosphorCoverage": "99/103"
       }
     },
     "Ejsbøl Sø": {
@@ -19827,21 +19975,21 @@
       "viaOwnCatchment": 1,
       "viaUpstream": 17,
       "qualityCodeCounts": {
-        "0": 4,
-        "1": 7,
+        "0": 3,
+        "1": 8,
         "2": 7,
         "3": 0
       },
       "concretYear": {
-        "volumeM3": 634133,
+        "volumeM3": 628083,
         "volumeCoverage": "18/18",
-        "codKg": 32661,
+        "codKg": 31572,
         "codCoverage": "18/18",
-        "bodKg": 3982,
+        "bodKg": 3801,
         "bodCoverage": "18/18",
-        "nitrogenKg": 1344,
+        "nitrogenKg": 1271,
         "nitrogenCoverage": "18/18",
-        "phosphorKg": 202.24,
+        "phosphorKg": 190.29,
         "phosphorCoverage": "18/18"
       },
       "normalYear": {
@@ -20103,38 +20251,38 @@
       }
     },
     "Nr. Søby Sø": {
-      "outletsMatched": 5,
-      "viaOwnCatchment": 5,
+      "outletsMatched": 4,
+      "viaOwnCatchment": 4,
       "viaUpstream": 0,
       "qualityCodeCounts": {
-        "0": 1,
+        "0": 0,
         "1": 1,
         "2": 3,
         "3": 0
       },
       "concretYear": {
-        "volumeM3": 53525,
-        "volumeCoverage": "5/5",
-        "codKg": 2719,
-        "codCoverage": "5/5",
-        "bodKg": 328,
-        "bodCoverage": "5/5",
-        "nitrogenKg": 111,
-        "nitrogenCoverage": "5/5",
-        "phosphorKg": 16.2,
-        "phosphorCoverage": "5/5"
+        "volumeM3": 53190,
+        "volumeCoverage": "4/4",
+        "codKg": 2659,
+        "codCoverage": "4/4",
+        "bodKg": 318,
+        "bodCoverage": "4/4",
+        "nitrogenKg": 107,
+        "nitrogenCoverage": "4/4",
+        "phosphorKg": 15.5,
+        "phosphorCoverage": "4/4"
       },
       "normalYear": {
-        "volumeM3": 55272,
-        "volumeCoverage": "5/5",
-        "codKg": 2788,
-        "codCoverage": "5/5",
-        "bodKg": 336,
-        "bodCoverage": "5/5",
-        "nitrogenKg": 113,
-        "nitrogenCoverage": "5/5",
-        "phosphorKg": 17,
-        "phosphorCoverage": "5/5"
+        "volumeM3": 54926,
+        "volumeCoverage": "4/4",
+        "codKg": 2746,
+        "codCoverage": "4/4",
+        "bodKg": 329,
+        "bodCoverage": "4/4",
+        "nitrogenKg": 110,
+        "nitrogenCoverage": "4/4",
+        "phosphorKg": 16,
+        "phosphorCoverage": "4/4"
       }
     },
     "Vejlesø": {
@@ -20453,38 +20601,38 @@
       }
     },
     "Tange Sø": {
-      "outletsMatched": 66,
+      "outletsMatched": 67,
       "viaOwnCatchment": 10,
-      "viaUpstream": 56,
+      "viaUpstream": 57,
       "qualityCodeCounts": {
         "0": 17,
         "1": 4,
         "2": 39,
-        "3": 6
+        "3": 7
       },
       "concretYear": {
         "volumeM3": 828303,
-        "volumeCoverage": "66/66",
+        "volumeCoverage": "67/67",
         "codKg": 38823,
-        "codCoverage": "60/66",
+        "codCoverage": "60/67",
         "bodKg": 5129,
-        "bodCoverage": "60/66",
+        "bodCoverage": "60/67",
         "nitrogenKg": 1740,
-        "nitrogenCoverage": "60/66",
+        "nitrogenCoverage": "60/67",
         "phosphorKg": 243,
-        "phosphorCoverage": "60/66"
+        "phosphorCoverage": "60/67"
       },
       "normalYear": {
         "volumeM3": 994751,
-        "volumeCoverage": "59/66",
+        "volumeCoverage": "59/67",
         "codKg": 47136,
-        "codCoverage": "59/66",
+        "codCoverage": "59/67",
         "bodKg": 6272,
-        "bodCoverage": "59/66",
+        "bodCoverage": "59/67",
         "nitrogenKg": 2143,
-        "nitrogenCoverage": "59/66",
+        "nitrogenCoverage": "59/67",
         "phosphorKg": 299.35,
-        "phosphorCoverage": "59/66"
+        "phosphorCoverage": "59/67"
       }
     },
     "Klejtrup Sø": {
@@ -20768,38 +20916,38 @@
       }
     },
     "Svenstrup Lergrav": {
-      "outletsMatched": 166,
-      "viaOwnCatchment": 38,
-      "viaUpstream": 128,
+      "outletsMatched": 164,
+      "viaOwnCatchment": 37,
+      "viaUpstream": 127,
       "qualityCodeCounts": {
         "0": 21,
-        "1": 55,
+        "1": 53,
         "2": 83,
         "3": 7
       },
       "concretYear": {
         "volumeM3": 1797298,
-        "volumeCoverage": "166/166",
+        "volumeCoverage": "164/164",
         "codKg": 113883,
-        "codCoverage": "159/166",
+        "codCoverage": "157/164",
         "bodKg": 16850,
-        "bodCoverage": "159/166",
+        "bodCoverage": "157/164",
         "nitrogenKg": 6237,
-        "nitrogenCoverage": "159/166",
+        "nitrogenCoverage": "157/164",
         "phosphorKg": 1015.48,
-        "phosphorCoverage": "159/166"
+        "phosphorCoverage": "157/164"
       },
       "normalYear": {
         "volumeM3": 1602105,
-        "volumeCoverage": "159/166",
+        "volumeCoverage": "157/164",
         "codKg": 93422,
-        "codCoverage": "159/166",
+        "codCoverage": "157/164",
         "bodKg": 13768,
-        "bodCoverage": "159/166",
+        "bodCoverage": "157/164",
         "nitrogenKg": 5155,
-        "nitrogenCoverage": "159/166",
+        "nitrogenCoverage": "157/164",
         "phosphorKg": 884.35,
-        "phosphorCoverage": "159/166"
+        "phosphorCoverage": "157/164"
       }
     },
     "Søgård Sø v. Herlufmagle": {
@@ -20977,6 +21125,41 @@
         "phosphorCoverage": "2/2"
       }
     },
+    "Hundsemyre": {
+      "outletsMatched": 1,
+      "viaOwnCatchment": 1,
+      "viaUpstream": 0,
+      "qualityCodeCounts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 1
+      },
+      "concretYear": {
+        "volumeM3": 0,
+        "volumeCoverage": "1/1",
+        "codKg": 0,
+        "codCoverage": "0/1",
+        "bodKg": 0,
+        "bodCoverage": "0/1",
+        "nitrogenKg": 0,
+        "nitrogenCoverage": "0/1",
+        "phosphorKg": 0,
+        "phosphorCoverage": "0/1"
+      },
+      "normalYear": {
+        "volumeM3": 0,
+        "volumeCoverage": "0/1",
+        "codKg": 0,
+        "codCoverage": "0/1",
+        "bodKg": 0,
+        "bodCoverage": "0/1",
+        "nitrogenKg": 0,
+        "nitrogenCoverage": "0/1",
+        "phosphorKg": 0,
+        "phosphorCoverage": "0/1"
+      }
+    },
     "Kielstrup Sø": {
       "outletsMatched": 1,
       "viaOwnCatchment": 0,
@@ -21118,38 +21301,38 @@
       }
     },
     "Hinge Sø": {
-      "outletsMatched": 70,
+      "outletsMatched": 71,
       "viaOwnCatchment": 5,
-      "viaUpstream": 65,
+      "viaUpstream": 66,
       "qualityCodeCounts": {
         "0": 11,
         "1": 2,
         "2": 49,
-        "3": 8
+        "3": 9
       },
       "concretYear": {
         "volumeM3": 848580,
-        "volumeCoverage": "70/70",
+        "volumeCoverage": "71/71",
         "codKg": 37100,
-        "codCoverage": "62/70",
+        "codCoverage": "62/71",
         "bodKg": 4945,
-        "bodCoverage": "62/70",
+        "bodCoverage": "62/71",
         "nitrogenKg": 1676,
-        "nitrogenCoverage": "62/70",
+        "nitrogenCoverage": "62/71",
         "phosphorKg": 224.26,
-        "phosphorCoverage": "62/70"
+        "phosphorCoverage": "62/71"
       },
       "normalYear": {
         "volumeM3": 1025558,
-        "volumeCoverage": "61/70",
+        "volumeCoverage": "61/71",
         "codKg": 45646,
-        "codCoverage": "61/70",
+        "codCoverage": "61/71",
         "bodKg": 6117,
-        "bodCoverage": "61/70",
+        "bodCoverage": "61/71",
         "nitrogenKg": 2081,
-        "nitrogenCoverage": "61/70",
+        "nitrogenCoverage": "61/71",
         "phosphorKg": 281.29,
-        "phosphorCoverage": "61/70"
+        "phosphorCoverage": "61/71"
       }
     },
     "Snæbum Sø": {
@@ -21293,38 +21476,38 @@
       }
     },
     "Skanderborg Sø": {
-      "outletsMatched": 275,
-      "viaOwnCatchment": 49,
+      "outletsMatched": 276,
+      "viaOwnCatchment": 50,
       "viaUpstream": 226,
       "qualityCodeCounts": {
         "0": 18,
         "1": 48,
         "2": 181,
-        "3": 28
+        "3": 29
       },
       "concretYear": {
         "volumeM3": 5337613,
-        "volumeCoverage": "275/275",
+        "volumeCoverage": "276/276",
         "codKg": 203472,
-        "codCoverage": "247/275",
+        "codCoverage": "247/276",
         "bodKg": 26125,
-        "bodCoverage": "247/275",
+        "bodCoverage": "247/276",
         "nitrogenKg": 8016,
-        "nitrogenCoverage": "247/275",
+        "nitrogenCoverage": "247/276",
         "phosphorKg": 868.31,
-        "phosphorCoverage": "247/275"
+        "phosphorCoverage": "247/276"
       },
       "normalYear": {
         "volumeM3": 5340894,
-        "volumeCoverage": "247/275",
+        "volumeCoverage": "247/276",
         "codKg": 204243,
-        "codCoverage": "247/275",
+        "codCoverage": "247/276",
         "bodKg": 26422,
-        "bodCoverage": "247/275",
+        "bodCoverage": "247/276",
         "nitrogenKg": 8142,
-        "nitrogenCoverage": "247/275",
+        "nitrogenCoverage": "247/276",
         "phosphorKg": 887.44,
-        "phosphorCoverage": "247/275"
+        "phosphorCoverage": "247/276"
       }
     },
     "Søbygård Sø": {
@@ -21433,38 +21616,38 @@
       }
     },
     "Vedsø, Rindsholm": {
-      "outletsMatched": 83,
+      "outletsMatched": 84,
       "viaOwnCatchment": 2,
-      "viaUpstream": 81,
+      "viaUpstream": 82,
       "qualityCodeCounts": {
         "0": 23,
         "1": 7,
         "2": 47,
-        "3": 6
+        "3": 7
       },
       "concretYear": {
         "volumeM3": 817970,
-        "volumeCoverage": "83/83",
+        "volumeCoverage": "84/84",
         "codKg": 37776,
-        "codCoverage": "77/83",
+        "codCoverage": "77/84",
         "bodKg": 5006,
-        "bodCoverage": "77/83",
+        "bodCoverage": "77/84",
         "nitrogenKg": 1696,
-        "nitrogenCoverage": "77/83",
+        "nitrogenCoverage": "77/84",
         "phosphorKg": 233.23,
-        "phosphorCoverage": "77/83"
+        "phosphorCoverage": "77/84"
       },
       "normalYear": {
         "volumeM3": 977564,
-        "volumeCoverage": "76/83",
+        "volumeCoverage": "76/84",
         "codKg": 45914,
-        "codCoverage": "76/83",
+        "codCoverage": "76/84",
         "bodKg": 6126,
-        "bodCoverage": "76/83",
+        "bodCoverage": "76/84",
         "nitrogenKg": 2085,
-        "nitrogenCoverage": "76/83",
+        "nitrogenCoverage": "76/84",
         "phosphorKg": 289.65,
-        "phosphorCoverage": "76/83"
+        "phosphorCoverage": "76/84"
       }
     },
     "Viborg Søndersø": {
@@ -21608,38 +21791,38 @@
       }
     },
     "Arresø": {
-      "outletsMatched": 177,
+      "outletsMatched": 180,
       "viaOwnCatchment": 31,
-      "viaUpstream": 146,
+      "viaUpstream": 149,
       "qualityCodeCounts": {
-        "0": 81,
+        "0": 82,
         "1": 37,
         "2": 58,
-        "3": 1
+        "3": 3
       },
       "concretYear": {
-        "volumeM3": 2592116,
-        "volumeCoverage": "177/177",
-        "codKg": 122093,
-        "codCoverage": "176/177",
-        "bodKg": 16821,
-        "bodCoverage": "176/177",
-        "nitrogenKg": 6476,
-        "nitrogenCoverage": "176/177",
-        "phosphorKg": 1099.55,
-        "phosphorCoverage": "176/177"
+        "volumeM3": 2595503,
+        "volumeCoverage": "180/180",
+        "codKg": 122516,
+        "codCoverage": "177/180",
+        "bodKg": 16906,
+        "bodCoverage": "177/180",
+        "nitrogenKg": 6510,
+        "nitrogenCoverage": "177/180",
+        "phosphorKg": 1108.02,
+        "phosphorCoverage": "177/180"
       },
       "normalYear": {
-        "volumeM3": 3385785,
-        "volumeCoverage": "176/177",
-        "codKg": 154092,
-        "codCoverage": "176/177",
-        "bodKg": 23173,
-        "bodCoverage": "176/177",
-        "nitrogenKg": 8570,
-        "nitrogenCoverage": "176/177",
-        "phosphorKg": 1538.76,
-        "phosphorCoverage": "176/177"
+        "volumeM3": 3394842,
+        "volumeCoverage": "177/180",
+        "codKg": 155224,
+        "codCoverage": "177/180",
+        "bodKg": 23399,
+        "bodCoverage": "177/180",
+        "nitrogenKg": 8661,
+        "nitrogenCoverage": "177/180",
+        "phosphorKg": 1561.36,
+        "phosphorCoverage": "177/180"
       }
     },
     "Buesø": {
@@ -21713,38 +21896,38 @@
       }
     },
     "Frederiksborg Slotssø": {
-      "outletsMatched": 13,
-      "viaOwnCatchment": 7,
+      "outletsMatched": 15,
+      "viaOwnCatchment": 9,
       "viaUpstream": 6,
       "qualityCodeCounts": {
         "0": 11,
         "1": 2,
         "2": 0,
-        "3": 0
+        "3": 2
       },
       "concretYear": {
         "volumeM3": 49809,
-        "volumeCoverage": "13/13",
+        "volumeCoverage": "15/15",
         "codKg": 1453,
-        "codCoverage": "13/13",
+        "codCoverage": "13/15",
         "bodKg": 184,
-        "bodCoverage": "13/13",
+        "bodCoverage": "13/15",
         "nitrogenKg": 93,
-        "nitrogenCoverage": "13/13",
+        "nitrogenCoverage": "13/15",
         "phosphorKg": 13.45,
-        "phosphorCoverage": "13/13"
+        "phosphorCoverage": "13/15"
       },
       "normalYear": {
         "volumeM3": 61276,
-        "volumeCoverage": "13/13",
+        "volumeCoverage": "13/15",
         "codKg": 1826,
-        "codCoverage": "13/13",
+        "codCoverage": "13/15",
         "bodKg": 231,
-        "bodCoverage": "13/13",
+        "bodCoverage": "13/15",
         "nitrogenKg": 116,
-        "nitrogenCoverage": "13/13",
+        "nitrogenCoverage": "13/15",
         "phosphorKg": 17.32,
-        "phosphorCoverage": "13/13"
+        "phosphorCoverage": "13/15"
       }
     },
     "Jels Nedersø": {
@@ -21818,38 +22001,38 @@
       }
     },
     "Klæggrav i Overenge 7A": {
-      "outletsMatched": 351,
+      "outletsMatched": 352,
       "viaOwnCatchment": 0,
-      "viaUpstream": 351,
+      "viaUpstream": 352,
       "qualityCodeCounts": {
         "0": 57,
         "1": 29,
         "2": 254,
-        "3": 11
+        "3": 12
       },
       "concretYear": {
         "volumeM3": 5199972,
-        "volumeCoverage": "351/351",
+        "volumeCoverage": "352/352",
         "codKg": 260756,
-        "codCoverage": "340/351",
+        "codCoverage": "340/352",
         "bodKg": 36747,
-        "bodCoverage": "340/351",
+        "bodCoverage": "340/352",
         "nitrogenKg": 13085,
-        "nitrogenCoverage": "340/351",
+        "nitrogenCoverage": "340/352",
         "phosphorKg": 1822.4,
-        "phosphorCoverage": "340/351"
+        "phosphorCoverage": "340/352"
       },
       "normalYear": {
         "volumeM3": 5499256,
-        "volumeCoverage": "340/351",
+        "volumeCoverage": "340/352",
         "codKg": 265550,
-        "codCoverage": "340/351",
+        "codCoverage": "340/352",
         "bodKg": 37007,
-        "bodCoverage": "340/351",
+        "bodCoverage": "340/352",
         "nitrogenKg": 13101,
-        "nitrogenCoverage": "340/351",
+        "nitrogenCoverage": "340/352",
         "phosphorKg": 1800.31,
-        "phosphorCoverage": "340/351"
+        "phosphorCoverage": "340/352"
       }
     },
     "Rygbjerg Sø": {
@@ -21923,38 +22106,38 @@
       }
     },
     "Svogerslev Sø": {
-      "outletsMatched": 105,
+      "outletsMatched": 104,
       "viaOwnCatchment": 8,
-      "viaUpstream": 97,
+      "viaUpstream": 96,
       "qualityCodeCounts": {
-        "0": 68,
+        "0": 67,
         "1": 33,
         "2": 4,
         "3": 0
       },
       "concretYear": {
-        "volumeM3": 924539,
-        "volumeCoverage": "105/105",
-        "codKg": 49837,
-        "codCoverage": "105/105",
-        "bodKg": 6522,
-        "bodCoverage": "105/105",
-        "nitrogenKg": 2262,
-        "nitrogenCoverage": "105/105",
-        "phosphorKg": 333.15,
-        "phosphorCoverage": "105/105"
+        "volumeM3": 910112,
+        "volumeCoverage": "104/104",
+        "codKg": 47240,
+        "codCoverage": "104/104",
+        "bodKg": 6089,
+        "bodCoverage": "104/104",
+        "nitrogenKg": 2089,
+        "nitrogenCoverage": "104/104",
+        "phosphorKg": 304.25,
+        "phosphorCoverage": "104/104"
       },
       "normalYear": {
-        "volumeM3": 1069439,
-        "volumeCoverage": "105/105",
-        "codKg": 55689,
-        "codCoverage": "105/105",
-        "bodKg": 7293,
-        "bodCoverage": "105/105",
-        "nitrogenKg": 2531,
-        "nitrogenCoverage": "105/105",
-        "phosphorKg": 373.62,
-        "phosphorCoverage": "105/105"
+        "volumeM3": 1053142,
+        "volumeCoverage": "104/104",
+        "codKg": 52756,
+        "codCoverage": "104/104",
+        "bodKg": 6804,
+        "bodCoverage": "104/104",
+        "nitrogenKg": 2335,
+        "nitrogenCoverage": "104/104",
+        "phosphorKg": 341.02,
+        "phosphorCoverage": "104/104"
       }
     },
     "Dons Nørresø": {
@@ -22098,38 +22281,38 @@
       }
     },
     "Haderslev Dam": {
-      "outletsMatched": 169,
+      "outletsMatched": 172,
       "viaOwnCatchment": 33,
-      "viaUpstream": 136,
+      "viaUpstream": 139,
       "qualityCodeCounts": {
         "0": 33,
         "1": 6,
         "2": 128,
-        "3": 2
+        "3": 5
       },
       "concretYear": {
         "volumeM3": 2520246,
-        "volumeCoverage": "169/169",
+        "volumeCoverage": "172/172",
         "codKg": 119876,
-        "codCoverage": "167/169",
+        "codCoverage": "167/172",
         "bodKg": 16117,
-        "bodCoverage": "167/169",
+        "bodCoverage": "167/172",
         "nitrogenKg": 5564,
-        "nitrogenCoverage": "167/169",
+        "nitrogenCoverage": "167/172",
         "phosphorKg": 772.18,
-        "phosphorCoverage": "167/169"
+        "phosphorCoverage": "167/172"
       },
       "normalYear": {
         "volumeM3": 2678064,
-        "volumeCoverage": "167/169",
+        "volumeCoverage": "167/172",
         "codKg": 126195,
-        "codCoverage": "167/169",
+        "codCoverage": "167/172",
         "bodKg": 16911,
-        "bodCoverage": "167/169",
+        "bodCoverage": "167/172",
         "nitrogenKg": 5823,
-        "nitrogenCoverage": "167/169",
+        "nitrogenCoverage": "167/172",
         "phosphorKg": 804.88,
-        "phosphorCoverage": "167/169"
+        "phosphorCoverage": "167/172"
       }
     },
     "Mjang Dam": {
@@ -22378,38 +22561,38 @@
       }
     },
     "Bygholm Sø": {
-      "outletsMatched": 286,
+      "outletsMatched": 287,
       "viaOwnCatchment": 61,
-      "viaUpstream": 225,
+      "viaUpstream": 226,
       "qualityCodeCounts": {
         "0": 18,
         "1": 51,
         "2": 198,
-        "3": 19
+        "3": 20
       },
       "concretYear": {
         "volumeM3": 4494260,
-        "volumeCoverage": "286/286",
+        "volumeCoverage": "287/287",
         "codKg": 206383,
-        "codCoverage": "267/286",
+        "codCoverage": "267/287",
         "bodKg": 27308,
-        "bodCoverage": "267/286",
+        "bodCoverage": "267/287",
         "nitrogenKg": 9170,
-        "nitrogenCoverage": "267/286",
+        "nitrogenCoverage": "267/287",
         "phosphorKg": 1268.14,
-        "phosphorCoverage": "267/286"
+        "phosphorCoverage": "267/287"
       },
       "normalYear": {
         "volumeM3": 5503469,
-        "volumeCoverage": "267/286",
+        "volumeCoverage": "267/287",
         "codKg": 242861,
-        "codCoverage": "267/286",
+        "codCoverage": "267/287",
         "bodKg": 32299,
-        "bodCoverage": "267/286",
+        "bodCoverage": "267/287",
         "nitrogenKg": 10739,
-        "nitrogenCoverage": "267/286",
+        "nitrogenCoverage": "267/287",
         "phosphorKg": 1469.22,
-        "phosphorCoverage": "267/286"
+        "phosphorCoverage": "267/287"
       }
     },
     "Mes Sø": {
