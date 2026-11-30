@@ -236,4 +236,16 @@ function computeAllPointRisks(points, deps) {
   };
 }
 
-module.exports = { computeAllPointRisks, loadPulsPointsFull };
+/**
+ * Nulstiller den memoiserede punktliste, så næste loadPulsPointsFull() læser
+ * puls-data.json fra disk igen. Kaldes af server.js efter en watershed-sync,
+ * der har skiftet puls-data.json + de rækkenummer-afhængige filer (ellers
+ * sammenligner derived-index-guard hukommelsens gamle punkter mod et nyt
+ * manifest og slår sø-/kystvands-/vandløbskoblinger fra).
+ */
+function resetPulsPointsCache(staticDir) {
+  if (staticDir === undefined) _pulsPointsFullByDir.clear();
+  else _pulsPointsFullByDir.delete(staticDir);
+}
+
+module.exports = { computeAllPointRisks, loadPulsPointsFull, resetPulsPointsCache };

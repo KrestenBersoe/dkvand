@@ -2993,9 +2993,9 @@ app.get('/udloeb/:id', (req, res) => {
   const id = req.params.id;
   const points = loadPulsPointsFull();
   // NYT: indeholder nu BÅDE id (rækkeindeks) og outfallId (stabil GUID, se
-  // loadPulsPointsFull()) — points ændrer sig aldrig i processens levetid
-  // (kun ved genstart, som også nulstiller _pulsIdSet), så et simpelt
-  // engangs-lazy-build er nok; det gamle size-baserede staleness-tjek gav
+  // loadPulsPointsFull()) — points ændrer sig kun ved genstart eller efter en
+  // watershed-sync af puls-data.json (resetPulsDerivedCaches() nulstiller
+  // _pulsIdSet i begge tilfælde), så et simpelt engangs-lazy-build er nok; det gamle size-baserede staleness-tjek gav
   // ingen reel beskyttelse og ville fejlagtigt gen-bygge hver gang (dobbelt
   // størrelse pga. outfallId-nøglerne).
   if (!_pulsIdSet) {
@@ -6182,16 +6182,49 @@ const WATERSHED_SYNC_INTERVAL_MS = 24 * 3600 * 1000; // samme "manuel/sjælden c
 // kald, ellers sender hvert tick en fuld GET for alt frem for et betinget
 // If-None-Match, som er hele pointen med at cache ETags.
 const _watershedSyncEtagCache = {};
+
+// RETTET (2026-11-30, "blå badesteder" efter full rebuild): puls-data.json og de
+// rækkenummer-afhængige filer (se watershed-sync.js's DATASETS) blev skrevet til
+// disken, men serveren beholdt de GAMLE punkter i hukommelsen (memoiseret
+// indlæsning). derived-index-guard sammenligner hukommelsens punkter mod det
+// NYE manifest, fandt mismatch og slog koblingerne fra — indtil næste
+// genstart, som igen bagte det gamle image ind. Efter en sync, der har ændret
+// en af disse filer, nulstilles derfor ALLE hukommelseskopier afledt af
+// puls-data.json, så næste cyklus indlæser de nye punkter fra disken.
+const INDEX_DEPENDENT_DATASETS = new Set([
+  'puls-data', 'id15-lake-matches', 'id15-kystvand-matches', 'rbu-lake-links',
+  'vandlob-upstream-matches', 'lake-substance-load', 'lake-mfs-load', 'derived-index-manifest',
+]);
+function resetPulsDerivedCaches(reason) {
+  pulsRiskScoring.resetPulsPointsCache(STATIC_DIR);
+  _pulsIdSet = null;       // /udloeb/:id (SEO) — id-sæt bygget af punkterne
+  _pulsGrid = null;        // vejr-gitter bygget af puls-data.json
+  waterFlagsCache = null;  // isWater-flag pr. punkt-id (= rækkenummer)
+  console.log(`[watershed-sync] puls-data-afledte caches nulstillet (${reason})`);
+}
+
 async function runWatershedSync() {
   if (!process.env.WATERSHED_HUB_URL) return; // stille no-op, samme kontrakt som watershed-sync.js's egen main()
+  let indexFilesChanged = false;
   for (const [datasetKey, relativePath] of Object.entries(watershedSync.DATASETS)) {
     try {
       const r = await watershedSync.syncOne(datasetKey, relativePath, _watershedSyncEtagCache);
-      if (r.status === 'updated') console.log(`[watershed-sync] ${r.datasetKey}: ${r.status} (${r.bytes} bytes)`);
+      if (r.status === 'updated') {
+        console.log(`[watershed-sync] ${r.datasetKey}: ${r.status} (${r.bytes} bytes)`);
+        if (INDEX_DEPENDENT_DATASETS.has(datasetKey)) indexFilesChanged = true;
+      }
     } catch (e) {
       console.warn(`[watershed-sync] ${datasetKey} fejlede:`, e.message);
     }
+    // Manifestet er den SIDSTE indeks-afhængige fil: nulstil straks efter, så
+    // hukommelsen passer til manifestet så hurtigt som muligt (ikke først når
+    // de store flygtige filer nedenfor er hentet).
+    if (datasetKey === 'derived-index-manifest' && indexFilesChanged) {
+      resetPulsDerivedCaches('indeks-afhængige filer opdateret');
+      indexFilesChanged = false;
+    }
   }
+  if (indexFilesChanged) resetPulsDerivedCaches('indeks-afhængige filer opdateret (uden manifest)');
 }
 
 // NYT (Postgres-migrering): afventer at BEGGE moduler har oprettet deres
