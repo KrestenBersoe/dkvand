@@ -2528,7 +2528,7 @@
           <div class="doc-formula-label">Samlet risiko</div>
           <div class="doc-formula-body">R₀ = P<sub>overløb</sub> × (0,6 + 0,4 × S)</div>
           <div class="doc-formula-body">R = R₀ + R<sub>residual</sub> × (1 − R₀) &nbsp;(kun hvis P<sub>base</sub> &gt; 0 og et udløsningstidspunkt kan estimeres)</div>
-          <div class="doc-formula-note">R<sub>residual</sub> = 1,08 × e<sup>−t/τ</sup>, se Patogenmodel. <strong>t</strong> er tiden siden den seneste opadgående krydsning af udløbets tærskel i den henfaldsvægtede nedbørsserie for de seneste 7 dage — det er et <em>estimeret</em> tidspunkt, ikke et registreret overløb (PULS har ingen daterede enkelthændelser). Residualleddet gives <em>aldrig</em> til udløb uden registreret eller estimeret overløbshistorik (P<sub>base</sub> = 0, dvs. verificeret nul eller ingen data). For udløb med overløbshistorik kan R nå ~1,0 efter kraftig regn, også ved få overløb pr. år. Viral risiko har samme struktur med amplitude 0,5 + 0,3 × S og residual 0,75 × e<sup>−t/τ<sub>viral</sub></sup>. Hvis nedbørsdata mangler returneres ingen risiko — punktet vises gråt og udløser aldrig varsel.</div>
+          <div class="doc-formula-note">R<sub>residual</sub> = 1,08 × e<sup>−t/τ</sup> × min(3 × P<sub>base</sub>, 1), se Patogenmodel. <strong>t</strong> er tiden siden den seneste opadgående krydsning af udløbets tærskel i den henfaldsvægtede nedbørsserie for de seneste 7 dage — det er et <em>estimeret</em> tidspunkt, ikke et registreret overløb (PULS har ingen daterede enkelthændelser). Residualleddet gives <em>aldrig</em> til udløb uden registreret eller estimeret overløbshistorik (P<sub>base</sub> = 0, dvs. verificeret nul eller ingen data). For udløb med overløbshistorik kan R nå ~1,0 efter kraftig regn, også ved få overløb pr. år. Viral risiko har samme struktur med amplitude 0,5 + 0,3 × S og residual 0,75 × e<sup>−t/τ<sub>viral</sub></sup>. Hvis nedbørsdata mangler returneres ingen risiko — punktet vises gråt og udløser aldrig varsel.</div>
         </div>
 
         <table class="doc-table">
@@ -2572,8 +2572,8 @@
         </div>
         <div class="doc-formula">
           <div class="doc-formula-label">Residualforurening med sedimentrebound</div>
-          <div class="doc-formula-body">R<sub>residual</sub>(t) = 1,08 × e<sup>−t / τ</sup></div>
-          <div class="doc-formula-note">Sedimentrebound modellerer resuspension ~24t efter hændelse (Servais et al.). Kun for bakterier — ikke vira.</div>
+          <div class="doc-formula-body">R<sub>residual</sub>(t) = 1,08 × e<sup>−t / τ</sup> × min(3 × P<sub>base</sub>, 1)</div>
+          <div class="doc-formula-note">Sedimentrebound modellerer resuspension ~24t efter hændelse (Servais et al.). Kun for bakterier — ikke vira. Leddet vægtes med udløbets egen hændelsesfrekvens min(3 × P<sub>base</sub>, 1), så små, sjældne udløb ikke får samme efterskælv som store.</div>
         </div>
         <p><strong>Genbrugt til søers opstrøms-matching:</strong> samme τ-model bruges til at nedvægte et opstrøms udløbs bidrag til en sø efter beregnet rejsetid dertil (se Søvurdering). Matematisk er e<sup>−(t+rejsetid)/τ</sup> identisk med at gange det allerede tids-henfaldne residual med endnu en faktor e<sup>−rejsetid/τ</sup> — samme fysik, ingen ny model, blot anvendt på transportafstand i stedet for kun "tid siden hændelse".</p>
 
@@ -5197,7 +5197,11 @@ function computeViralRisk(pt) {
   // en risiko på op til ~100 % efter kraftig regn. HOLD I SYNC MED risk-model.js.
   if (overflowProbBase > 0 && lastEventAge !== null && lastEventAge >= 0) {
     const tauV      = seasonalTauViral();
-    const residualV = 0.75 * Math.exp(-lastEventAge / tauV);
+    // RETTET (2026-11-30, SG00000: 95-99 % for et udløb med ~6 m³ pr. hændelse):
+    // residual-leddet var ens for alle udløb med overflowProbBase > 0 uanset
+    // størrelse/hyppighed. Skaleret nu med udløbets egen hændelsesfrekvens, samme
+    // faktor som regn-leddet bruger (min(3 × P_base, 1)). HOLD I SYNC MED risk-model.js.
+    const residualV = 0.75 * Math.exp(-lastEventAge / tauV) * Math.min(overflowProbBase * 3, 1);
     viralRisk = Math.min(viralRisk + residualV * (1 - viralRisk), 1);
   }
 
@@ -12643,7 +12647,11 @@ function computeRisk(pt) {
   if (overflowProbBase > 0 && lastEventAge !== null && lastEventAge >= 0) {
     const tau       = seasonalTau();
     const amplitude = 0.9 * (1 + SEDIMENT_REBOUND);
-    const residual  = amplitude * Math.exp(-lastEventAge / tau);
+    // RETTET (2026-11-30, SG00000: 95-99 % for et udløb med ~6 m³ pr. hændelse):
+    // residual-leddet var ens for alle udløb med overflowProbBase > 0 uanset
+    // størrelse/hyppighed. Skaleret nu med udløbets egen hændelsesfrekvens, samme
+    // faktor som regn-leddet bruger (min(3 × P_base, 1)). HOLD I SYNC MED risk-model.js.
+    const residual  = amplitude * Math.exp(-lastEventAge / tau) * Math.min(overflowProbBase * 3, 1);
     risk = Math.min(risk + residual * (1 - risk), 1);
   }
 

@@ -42,6 +42,10 @@ const GRID_DEG           = 0.25; // skal matche gridKey()/cellKey() i server.js 
 
 function sigmoid(x) { return 1 / (1 + Math.exp(-x)); }
 
+// Vægt på residual-leddet: udløbets egen hændelsesfrekvens, samme ×3-faktor som
+// pOverflow bruger (computeRisk()/computeViralRisk()). 1 ved P_base ≥ 1/3.
+function residualWeight(overflowProbBase) { return Math.min(overflowProbBase * 3, 1); }
+
 // ── computeIntensityFactor — fælles for computeRisk() og computeViralRisk() ─
 // Tidligere to parallelle, matematisk identiske kopier (samme risiko for
 // stille afdrift som accumulateDecayed() nedenfor havde). thresholdMm er den
@@ -137,7 +141,11 @@ function computeRisk(pt) {
   if (overflowProbBase > 0 && lastEventAge !== null && lastEventAge !== undefined && lastEventAge >= 0) {
     const tau       = seasonalTau();
     const amplitude = 0.9 * (1 + SEDIMENT_REBOUND);
-    const residual  = amplitude * Math.exp(-lastEventAge / tau);
+    // RETTET (2026-11-30, SG00000: 95-99 % for et udløb med ~6 m³ pr. hændelse):
+    // residual-leddet var ens for alle udløb med overflowProbBase > 0 uanset
+    // størrelse/hyppighed. Skaleret nu med udløbets egen hændelsesfrekvens, samme
+    // faktor som regn-leddet bruger (min(3 × P_base, 1)). HOLD I SYNC MED KLIENTEN.
+    const residual  = amplitude * Math.exp(-lastEventAge / tau) * residualWeight(overflowProbBase);
     risk = Math.min(risk + residual * (1 - risk), 1);
   }
 
@@ -194,7 +202,11 @@ function computeViralRisk(pt) {
   // en risiko på op til ~100 % efter kraftig regn. HOLD I SYNC MED KLIENTEN.
   if (overflowProbBase > 0 && lastEventAge !== null && lastEventAge !== undefined && lastEventAge >= 0) {
     const tauV      = seasonalTauViral();
-    const residualV = VIRAL_RESIDUAL_AMPLITUDE * Math.exp(-lastEventAge / tauV);
+    // RETTET (2026-11-30, SG00000: 95-99 % for et udløb med ~6 m³ pr. hændelse):
+    // residual-leddet var ens for alle udløb med overflowProbBase > 0 uanset
+    // størrelse/hyppighed. Skaleret nu med udløbets egen hændelsesfrekvens, samme
+    // faktor som regn-leddet bruger (min(3 × P_base, 1)). HOLD I SYNC MED KLIENTEN.
+    const residualV = VIRAL_RESIDUAL_AMPLITUDE * Math.exp(-lastEventAge / tauV) * residualWeight(overflowProbBase);
     viralRisk = Math.min(viralRisk + residualV * (1 - viralRisk), 1);
   }
   return viralRisk;
@@ -378,7 +390,7 @@ module.exports = {
   sigmoid, seasonalTau, seasonalTauViral, cellKey, computeRisk, computeForecastRisk,
   computeViralRisk, computeForecastViralRisk, derivePulsFields, estimateLastEventAge,
   accumulateDecayed, computeIntensityFactor, riskBucket, shouldLogTransition,
-  GRID_DEG, TAU_BASE_DAYS, Q10, SEDIMENT_REBOUND, DK_RAINY_DAYS_YEAR, DK_WATER_TEMP, DK_DAYLIGHT_HRS,
+  GRID_DEG, TAU_BASE_DAYS, Q10, SEDIMENT_REBOUND, residualWeight, DK_RAINY_DAYS_YEAR, DK_WATER_TEMP, DK_DAYLIGHT_HRS,
   DEFAULT_THRESHOLD_MM, HOURLY_DECAY_TAU_DAYS, TAU_VIRAL_BASE, Q10_VIRAL,
 };
 
