@@ -309,5 +309,28 @@ test('shouldLogTransition: skift til/fra ingen-data tæller også som et skift',
   assert.strictEqual(shouldLogTransition('ingen-data', 'gul'), true);
 });
 
+// SG00000 (2026-11-30): ~6 m³ pr. hændelse og P_base 0,22 fik 95-99 % via residual-leddet,
+// samme som de største udløb. Residual skaleres nu med min(3 × P_base, 1).
+test('computeRisk: residual skaleres med udløbets hændelsesfrekvens (små, sjældne udløb får mindre efterskælv)', () => {
+  const small = computeRisk({ overflowProbBase: 16 / 73, meanVolumePerEvent: 6, precipMM: 0, lastEventAge: 0.5 });
+  const big   = computeRisk({ overflowProbBase: 0.59, meanVolumePerEvent: 33000, precipMM: 0, lastEventAge: 0.5 });
+  assert.ok(small.risk < big.risk, 'lille udløb skal have lavere risiko end stort');
+  assert.ok(small.risk > 0.5 && small.risk < 0.75, `SG00000-lignende: forventet ~63 %, fik ${small.risk}`);
+  assert.ok(big.risk > 0.9, `stort udløb uændret højt, fik ${big.risk}`);
+});
+
+test('computeRisk: ved P_base ≥ 1/3 er residual-vægten 1 (uændret adfærd)', () => {
+  const a = computeRisk({ overflowProbBase: 1 / 3, meanVolumePerEvent: 500, precipMM: 0, lastEventAge: 0.5 });
+  const b = computeRisk({ overflowProbBase: 1, meanVolumePerEvent: 500, precipMM: 0, lastEventAge: 0.5 });
+  assert.ok(Math.abs(a.risk - b.risk) < 1e-9);
+});
+
+test('computeViralRisk: residual skaleres også med hændelsesfrekvens', () => {
+  const { computeViralRisk } = require('./risk-model');
+  const small = computeViralRisk({ overflowProbBase: 0.1, meanVolumePerEvent: 6, precipMM: 0, lastEventAge: 0.5 });
+  const big   = computeViralRisk({ overflowProbBase: 0.6, meanVolumePerEvent: 6, precipMM: 0, lastEventAge: 0.5 });
+  assert.ok(small < big);
+});
+
 console.log(`\n${passed} bestået, ${failed} fejlet`);
 process.exit(failed > 0 ? 1 : 0);
